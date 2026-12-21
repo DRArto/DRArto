@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:111827,100:78350f&height=240&section=header&text=Welcome%20to%20Yug%27s%20GitHub&fontSize=42&fontColor=ffffff&desc=%3C%2F%3E%20Creator%20tools%20%C2%B7%20Stickman%20stories%20%C2%B7%20Voxel%20boss%20fights%20%F0%9F%8F%AE&descSize=16&descAlignY=68&animation=fadeIn" width="100%" alt="Welcome to Yug's GitHub"/>
 
+<img src="profile.svg" width="180" alt="Yug — AI profile portrait"/>
+
+<br/>
+
 <a href="https://www.instagram.com/stickman.timeline.tales/"><img src="https://img.shields.io/badge/Instagram-%40stickman.timeline.tales-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="https://www.youtube.com/@VoxelBossFights"><img src="https://img.shields.io/badge/YouTube-Voxel%20Boss%20Fights-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <a href="https://github.com/DRArto?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Free%20creator%20tools-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/></a>
