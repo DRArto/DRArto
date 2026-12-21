@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:111827,100:78350f&height=240&section=header&text=Welcome%20to%20Yug%27s%20GitHub&fontSize=42&fontColor=ffffff&desc=%3C%2F%3E%20Creator%20tools%20%C2%B7%20Stickman%20stories%20%C2%B7%20Voxel%20boss%20fights%20%F0%9F%8F%AE&descSize=16&descAlignY=68&animation=fadeIn" width="100%" alt="Welcome to Yug's GitHub"/>
+<img src="header.svg" width="100%" alt="Welcome to Yug GitHub"/>
 
 <img src="profile.svg" width="180" alt="Yug — AI profile portrait"/>
 
