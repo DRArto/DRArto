@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="240" viewBox="0 0 820 240">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset=".55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#78350f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="820" height="240" rx="20" fill="url(#g)"/>
+  <circle cx="712" cy="112" r="96" fill="url(#glow)"/>
+  <g fill="#fde68a">
+    <circle cx="72" cy="42" r="2"/><circle cx="150" cy="28" r="1.6"/>
+    <circle cx="560" cy="36" r="2"/><circle cx="632" cy="58" r="1.6"/>
+    <circle cx="96" cy="196" r="1.6"/><circle cx="520" cy="202" r="2"/>
+  </g>
+  <text x="410" y="104" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="42" font-weight="bold">Welcome to Yug's GitHub</text>
+  <text x="410" y="146" text-anchor="middle" fill="#d1d5db" font-family="sans-serif" font-size="17">&lt;/&gt; Creator tools · Stickman stories · Voxel boss fights</text>
+  <text x="410" y="184" text-anchor="middle" fill="#fbbf24" font-family="sans-serif" font-size="15">🏮 One hero. Endless bosses.</text>
+  <text x="676" y="146" font-size="72">🏮</text>
+  <path d="M0 214 Q 140 188 280 210 T 560 208 T 820 196 V240 H0 Z" fill="#f59e0b" opacity=".28"/>
+</svg>
