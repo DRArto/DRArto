@@ -12,6 +12,13 @@
 
 </div>
 
+<div align="center">
+<img src="showcase.svg" width="100%" alt="Yug showcase card"/>
+</div>
+
+# ✨ Y U G ✨
+### 🏮 The Lantern Keeper · Stickman × Voxel Creator
+
 ## 🏮 About me
 
 Hello there! I'm **Yug Pratap Singh Rajawat** from **India** 🇮🇳 — a short-video
@@ -55,6 +62,14 @@ them and open-sourced everything here. No API keys, no installs: just Python.
 If one saves you 10 minutes, a ⭐ tells me to keep building.
 Feedback and pull requests are very welcome — tell me what breaks.
 
+## 🃏 Holo Collector Card
+
+<div align="center"><img src="holo-card.svg" width="300" alt="Yug holo collector card"/></div>
+
+## 🐾 Code Pet
+
+<div align="center"><img src="code-pet.svg" width="100%" alt="Lumi the lantern code pet"/></div>
+
 ## 📊 Statistics
 
 <div align="center">
@@ -63,6 +78,10 @@ Feedback and pull requests are very welcome — tell me what breaks.
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DRArto&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=f59e0b" height="165" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=DRArto&theme=dark&hide_border=true&background=0d1117&ring=f59e0b&fire=f59e0b&currStreakLabel=f59e0b" alt="Contribution streak"/>
+
+### 🏙️ Contribution City
+
+<img src="skyline.svg" width="100%" alt="Contribution city skyline"/>
 
 ### Yug's Contribution Graph
 
