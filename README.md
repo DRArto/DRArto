@@ -2,7 +2,9 @@
 <img src="banner-starfield.svg" width="100%" alt="Yug Pratap Singh Rajawat — Stickman Explainers, Voxel Boss Fights, Creator Tools"/>
 </div>
 
-### ◎ About Me
+<img src="palette-starfield.svg" width="100%" alt="Starfield palette: Silver Greene D5DAD7, Golden Freestar D3A54F, Alien Aurora D35F3F, Crimson Fleet B72B3C, Blue Constellation 334A73, Deep Vanguard 1F2C41"/>
+
+<img src="section-about.svg" width="100%" alt="About Me"/>
 
 <table>
 <tr>
@@ -36,7 +38,7 @@ const yug = {
 </tr>
 </table>
 
-### ◎ Connect With Me
+<img src="section-connect.svg" width="100%" alt="Connect With Me"/>
 
 <div align="center">
 
@@ -49,7 +51,7 @@ const yug = {
 
 </div>
 
-### ◎ Tech Stack
+<img src="section-tech.svg" width="100%" alt="Tech Stack"/>
 
 <div align="center">
 
@@ -64,7 +66,7 @@ const yug = {
 
 </div>
 
-### ◎ Creator Tools
+<img src="section-tools.svg" width="100%" alt="Creator Tools"/>
 
 | Tool | What it does | Stars |
 |---|---|---|
@@ -76,7 +78,7 @@ const yug = {
 
 **99 projects, one per day** — building in public, Day 6 today. If a tool saves you 10 minutes, a ⭐ tells me to keep building.
 
-### ◎ GitHub Analytics
+<img src="section-analytics.svg" width="100%" alt="GitHub Analytics"/>
 
 <div align="center">
 
@@ -88,7 +90,7 @@ const yug = {
 
 </div>
 
-### ◎ GitHub Trophies
+<img src="section-trophies.svg" width="100%" alt="GitHub Trophies"/>
 
 <div align="center">
 <img src="https://github-trophies.vercel.app/?username=DRArto&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub trophies"/>
