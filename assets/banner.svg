@@ -1,4 +1,315 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img"><title>Yug — DRArto</title><desc>Cinematic Starfield banner, stickman and Altgard lantern over voxel horizon</desc><style>@media (prefers-reduced-motion:reduce){*{animation:none!important}} .tw{animation:tw 3s infinite alternate}@keyframes tw{from{opacity:.2}to{opacity:1}} .fl{animation:fl 4s ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(0)}to{transform:translateY(-8px)}} .cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}</style><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1F2C41"/><stop offset=".55" stop-color="#334A73"/><stop offset="1" stop-color="#B72B3C"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#D3A54F" stop-opacity=".9"/><stop offset="1" stop-color="#D3A54F" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="320" rx="24" fill="url(#g)"/><circle class="tw" cx="10" cy="15" r="1" fill="#D5DAD7" style="animation-delay:0s"/><circle class="tw" cx="107" cy="68" r="2" fill="#D5DAD7" style="animation-delay:1s"/><circle class="tw" cx="204" cy="121" r="3" fill="#D5DAD7" style="animation-delay:2s"/><circle class="tw" cx="301" cy="174" r="1" fill="#D5DAD7" style="animation-delay:3s"/><circle class="tw" cx="398" cy="47" r="2" fill="#D5DAD7" style="animation-delay:4s"/><circle class="tw" cx="495" cy="100" r="3" fill="#D5DAD7" style="animation-delay:0s"/><circle class="tw" cx="592" cy="153" r="1" fill="#D5DAD7" style="animation-delay:1s"/><circle class="tw" cx="689" cy="26" r="2" fill="#D5DAD7" style="animation-delay:2s"/><circle class="tw" cx="786" cy="79" r="3" fill="#D5DAD7" style="animation-delay:3s"/><circle class="tw" cx="883" cy="132" r="1" fill="#D5DAD7" style="animation-delay:4s"/><circle class="tw" cx="980" cy="185" r="2" fill="#D5DAD7" style="animation-delay:0s"/><circle class="tw" cx="1077" cy="58" r="3" fill="#D5DAD7" style="animation-delay:1s"/><circle class="tw" cx="1174" cy="111" r="1" fill="#D5DAD7" style="animation-delay:2s"/><circle class="tw" cx="91" cy="164" r="2" fill="#D5DAD7" style="animation-delay:3s"/><circle class="tw" cx="188" cy="37" r="3" fill="#D5DAD7" style="animation-delay:4s"/><circle class="tw" cx="285" cy="90" r="1" fill="#D5DAD7" style="animation-delay:0s"/><circle class="tw" cx="382" cy="143" r="2" fill="#D5DAD7" style="animation-delay:1s"/><circle class="tw" cx="479" cy="16" r="3" fill="#D5DAD7" style="animation-delay:2s"/><circle class="tw" cx="576" cy="69" r="1" fill="#D5DAD7" style="animation-delay:3s"/><circle class="tw" cx="673" cy="122" r="2" fill="#D5DAD7" style="animation-delay:4s"/><circle class="tw" cx="770" cy="175" r="3" fill="#D5DAD7" style="animation-delay:0s"/><circle class="tw" cx="867" cy="48" r="1" fill="#D5DAD7" style="animation-delay:1s"/><circle class="tw" cx="964" cy="101" r="2" fill="#D5DAD7" style="animation-delay:2s"/><circle class="tw" cx="1061" cy="154" r="3" fill="#D5DAD7" style="animation-delay:3s"/><circle class="tw" cx="1158" cy="27" r="1" fill="#D5DAD7" style="animation-delay:4s"/><circle class="tw" cx="75" cy="80" r="2" fill="#D5DAD7" style="animation-delay:0s"/><circle class="tw" cx="172" cy="133" r="3" fill="#D5DAD7" style="animation-delay:1s"/><circle class="tw" cx="269" cy="186" r="1" fill="#D5DAD7" style="animation-delay:2s"/><circle class="tw" cx="366" cy="59" r="2" fill="#D5DAD7" style="animation-delay:3s"/><circle class="tw" cx="463" cy="112" r="3" fill="#D5DAD7" style="animation-delay:4s"/><circle class="tw" cx="560" cy="165" r="1" fill="#D5DAD7" style="animation-delay:0s"/><circle class="tw" cx="657" cy="38" r="2" fill="#D5DAD7" style="animation-delay:1s"/><circle class="tw" cx="754" cy="91" r="3" fill="#D5DAD7" style="animation-delay:2s"/><circle class="tw" cx="851" cy="144" r="1" fill="#D5DAD7" style="animation-delay:3s"/><circle class="tw" cx="948" cy="17" r="2" fill="#D5DAD7" style="animation-delay:4s"/><circle class="tw" cx="1045" cy="70" r="3" fill="#D5DAD7" style="animation-delay:0s"/><circle class="tw" cx="1142" cy="123" r="1" fill="#D5DAD7" style="animation-delay:1s"/><circle class="tw" cx="59" cy="176" r="2" fill="#D5DAD7" style="animation-delay:2s"/><circle class="tw" cx="156" cy="49" r="3" fill="#D5DAD7" style="animation-delay:3s"/><circle class="tw" cx="253" cy="102" r="1" fill="#D5DAD7" style="animation-delay:4s"/><circle class="tw" cx="350" cy="155" r="2" fill="#D5DAD7" style="animation-delay:0s"/><circle class="tw" cx="447" cy="28" r="3" fill="#D5DAD7" style="animation-delay:1s"/><circle class="tw" cx="544" cy="81" r="1" fill="#D5DAD7" style="animation-delay:2s"/><circle class="tw" cx="641" cy="134" r="2" fill="#D5DAD7" style="animation-delay:3s"/><circle class="tw" cx="738" cy="187" r="3" fill="#D5DAD7" style="animation-delay:4s"/><circle cx="600" cy="118" r="86" fill="none" stroke="#D5DAD7" stroke-width="5"/><text x="600" y="138" text-anchor="middle" font-family="Arial" font-size="64" font-weight="800" letter-spacing="14" fill="#D5DAD7">YUG</text><text x="600" y="228" text-anchor="middle" font-family="Arial" font-size="20" letter-spacing="6" fill="#D3A54F">PRATAP SINGH RAJAWAT · DRArto</text><text x="600" y="262" text-anchor="middle" font-family="Arial" font-size="16" letter-spacing="4" fill="#D5DAD7">STICKMAN · VOXEL BOSS FIGHTS · CREATOR TOOLS</text>
-<g stroke="#D5DAD7" stroke-width="7" stroke-linecap="round" fill="none"><circle cx="205" cy="150" r="28"/><path d="M205 178v62M205 198l-38 28M205 198l42 18M205 240l-34 52M205 240l38 52"/></g><circle cx="285" cy="205" r="58" fill="url(#glow)"/><g class="fl"><rect x="262" y="182" width="46" height="58" rx="8" fill="#D35F3F" stroke="#D3A54F" stroke-width="4"/><rect x="274" y="196" width="22" height="30" fill="#D3A54F"/></g>
-<g><rect x="900" y="150" width="72" height="72" fill="#D3A54F"/><rect x="918" y="176" width="12" height="12" fill="#1F2C41"/><rect x="942" y="176" width="12" height="12" fill="#1F2C41"/><rect x="900" y="222" width="72" height="18" fill="#B72B3C"/><rect x="908" y="240" width="56" height="62" fill="#334A73"/></g>
-<g fill="#1F2C41"><rect y="298" width="1200" height="22"/><rect x="40" y="282" width="90" height="18"/><rect x="1020" y="278" width="110" height="22"/></g><g><rect y="306" width="200" height="14" fill="#D5DAD7"/><rect x="200" y="306" width="200" height="14" fill="#D3A54F"/><rect x="400" y="306" width="200" height="14" fill="#D35F3F"/><rect x="600" y="306" width="200" height="14" fill="#B72B3C"/><rect x="800" y="306" width="200" height="14" fill="#334A73"/><rect x="1000" y="306" width="200" height="14" fill="#1F2C41"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="bn-title bn-desc">
+<title id="bn-title">Yug (DRArto) — Starfield &amp; Altgard Lantern Hero Banner</title>
+<desc id="bn-desc">Animated midnight-navy starfield featuring a three-layer parallax sky, the stepped voxel horizon of Altgard, a glowing suspended iron lantern with rising embers, and a stickman silhouette looking toward the light beside the YUG / DRArto wordmark.</desc>
+<style>
+  :root {
+    --sf-midnight: #1F2C41;
+    --sf-slate: #334A73;
+    --sf-starlight: #D5DAD7;
+    --sf-gold: #D3A54F;
+    --sf-ember: #D35F3F;
+    --sf-crimson: #B72B3C;
+    --sf-shadow: #151F2E;
+    --sf-slate-hi: #445F8F;
+    --sf-light-surface: #ECEFED;
+  }
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .tw { animation: starTwinkle 3.6s ease-in-out infinite alternate; }
+  @keyframes starTwinkle {
+    0% { opacity: 0.25; transform: scale(0.85); }
+    100% { opacity: 1; transform: scale(1.15); }
+  }
+  .drift-far { animation: starDrift 60s linear infinite alternate; }
+  .drift-mid { animation: starDrift 38s linear infinite alternate; }
+  .drift-near { animation: starDrift 22s linear infinite alternate; }
+  @keyframes starDrift {
+    0% { transform: translateX(0px); }
+    100% { transform: translateX(-120px); }
+  }
+  .lglow { transform-origin: 952px 150px; animation: lanternGlowPulse 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate; }
+  @keyframes lanternGlowPulse {
+    0% { opacity: 0.58; transform: scale(0.94); }
+    100% { opacity: 0.96; transform: scale(1.08); }
+  }
+  .lflame { transform-origin: 952px 160px; animation: lanternFlicker 1.9s ease-in-out infinite; }
+  @keyframes lanternFlicker {
+    0%, 100% { transform: scaleY(1) skewX(0deg); opacity: 0.96; }
+    28% { transform: scaleY(1.08) skewX(-2deg); opacity: 1; }
+    56% { transform: scaleY(0.93) skewX(1.8deg); opacity: 0.86; }
+    80% { transform: scaleY(1.04) skewX(-1deg); opacity: 0.94; }
+  }
+  .lsway { transform-origin: 952px 112px; animation: lanternSway 3.6s ease-in-out infinite alternate; }
+  @keyframes lanternSway {
+    0% { transform: rotate(-1.2deg); }
+    100% { transform: rotate(1.2deg); }
+  }
+  .stick-float { transform-origin: 832px 205px; animation: stickmanFloat 3.6s ease-in-out infinite alternate; }
+  @keyframes stickmanFloat {
+    0% { transform: translateY(0px) rotate(-0.8deg); }
+    100% { transform: translateY(-4px) rotate(1deg); }
+  }
+  .scarf-wave { transform-origin: 822px 175px; animation: scarfFlutter 2.8s ease-in-out infinite alternate; }
+  @keyframes scarfFlutter {
+    0% { transform: skewY(-3deg) scaleX(0.96); }
+    100% { transform: skewY(4deg) scaleX(1.05); }
+  }
+  .em { animation: emberRiseA 5s ease-out infinite; }
+  .eb { animation-name: emberRiseB; }
+  .ec { animation-name: emberRiseC; }
+  @keyframes emberRiseA {
+    0% { transform: translate(0px, 0px); opacity: 0; }
+    20% { opacity: 0.9; }
+    100% { transform: translate(-12px, -54px); opacity: 0; }
+  }
+  @keyframes emberRiseB {
+    0% { transform: translate(0px, 0px); opacity: 0; }
+    24% { opacity: 0.92; }
+    100% { transform: translate(14px, -58px); opacity: 0; }
+  }
+  @keyframes emberRiseC {
+    0% { transform: translate(0px, 0px); opacity: 0; }
+    18% { opacity: 0.85; }
+    100% { transform: translate(5px, -48px); opacity: 0; }
+  }
+  .sheen { animation: gradientSweep 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+  @keyframes gradientSweep {
+    0% { transform: translateX(-290px); }
+    65%, 100% { transform: translateX(620px); }
+  }
+  .dot-pulse { transform-origin: 88px 72px; animation: lanternGlowPulse 2.4s ease-in-out infinite alternate; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+</style>
+<defs>
+  <clipPath id="bannerClip">
+    <rect x="0" y="0" width="1200" height="320" rx="16"/>
+  </clipPath>
+  <clipPath id="ruleClip">
+    <rect x="72" y="198" width="286" height="3.5" rx="1.8"/>
+  </clipPath>
+  <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#151F2E"/>
+    <stop offset="52%" stop-color="#1F2C41"/>
+    <stop offset="100%" stop-color="#334A73" stop-opacity="0.88"/>
+  </linearGradient>
+  <radialGradient id="vignette" cx="50%" cy="46%" r="68%">
+    <stop offset="55%" stop-color="#151F2E" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#151F2E" stop-opacity="0.72"/>
+  </radialGradient>
+  <radialGradient id="lanternAtmosphere" cx="952" cy="150" r="340" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#D3A54F" stop-opacity="0.28"/>
+    <stop offset="42%" stop-color="#D35F3F" stop-opacity="0.1"/>
+    <stop offset="100%" stop-color="#1F2C41" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="haloOuter" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#D3A54F" stop-opacity="0.32"/>
+    <stop offset="52%" stop-color="#D3A54F" stop-opacity="0.1"/>
+    <stop offset="100%" stop-color="#D3A54F" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="haloInner" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#D35F3F" stop-opacity="0.52"/>
+    <stop offset="55%" stop-color="#D3A54F" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#D35F3F" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="glassGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#D5DAD7" stop-opacity="0.9"/>
+    <stop offset="32%" stop-color="#D3A54F"/>
+    <stop offset="100%" stop-color="#D35F3F"/>
+  </linearGradient>
+  <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#D3A54F" stop-opacity="0"/>
+    <stop offset="45%" stop-color="#D3A54F"/>
+    <stop offset="72%" stop-color="#D35F3F"/>
+    <stop offset="100%" stop-color="#D35F3F" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="groundPool" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#D3A54F" stop-opacity="0.32"/>
+    <stop offset="100%" stop-color="#D3A54F" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<g clip-path="url(#bannerClip)">
+  <!-- 1. Sky canvas + warm lantern atmospheric scatter -->
+  <rect width="1200" height="320" fill="url(#skyGrad)"/>
+  <rect width="1200" height="320" fill="url(#lanternAtmosphere)"/>
+
+  <!-- Subtle Starfield astrolabe rings -->
+  <g fill="none" style="stroke:var(--sf-slate-hi)" stroke-width="1" opacity="0.22">
+    <circle cx="952" cy="150" r="146" stroke-dasharray="3 9"/>
+    <circle cx="952" cy="150" r="218" stroke-dasharray="2 14"/>
+    <line x1="952" y1="22" x2="952" y2="278" stroke-dasharray="2 12" opacity="0.5"/>
+  </g>
+
+  <!-- 2. Three-layer parallax starfield -->
+  <g class="drift-far">
+    <circle cx="42.0" cy="34.0" r="1.3" style="fill:var(--sf-starlight)" opacity="0.36"/><circle cx="118.0" cy="28.0" r="1.1" style="fill:var(--sf-starlight)" opacity="0.41"/><circle cx="210.0" cy="44.0" r="1.3" style="fill:var(--sf-starlight)" opacity="0.52"/><circle cx="318.0" cy="22.0" r="1.4" style="fill:var(--sf-starlight)" opacity="0.37"/><circle cx="402.0" cy="52.0" r="1.2" style="fill:var(--sf-starlight)" opacity="0.36"/><circle cx="488.0" cy="30.0" r="1.0" style="fill:var(--sf-starlight)" opacity="0.48"/><circle cx="576.0" cy="48.0" r="0.9" style="fill:var(--sf-starlight)" opacity="0.4"/><circle cx="652.0" cy="24.0" r="1.3" style="fill:var(--sf-starlight)" opacity="0.49"/><circle cx="734.0" cy="42.0" r="1.0" style="fill:var(--sf-starlight)" opacity="0.5"/><circle cx="798.0" cy="26.0" r="1.4" style="fill:var(--sf-starlight)" opacity="0.35"/><circle cx="866.0" cy="56.0" r="1.4" style="fill:var(--sf-starlight)" opacity="0.52"/><circle cx="924.0" cy="30.0" r="1.1" style="fill:var(--sf-starlight)" opacity="0.39"/><circle cx="1042.0" cy="24.0" r="1.5" style="fill:var(--sf-starlight)" opacity="0.43"/><circle cx="1126.0" cy="44.0" r="1.0" style="fill:var(--sf-starlight)" opacity="0.37"/><circle cx="1178.0" cy="86.0" r="1.4" style="fill:var(--sf-starlight)" opacity="0.5"/><circle cx="1146.0" cy="152.0" r="1.4" style="fill:var(--sf-starlight)" opacity="0.53"/><circle cx="1094.0" cy="96.0" r="1.2" style="fill:var(--sf-starlight)" opacity="0.59"/><circle cx="1240.0" cy="62.0" r="1.1" style="fill:var(--sf-starlight)" opacity="0.49"/><circle cx="1296.0" cy="128.0" r="1.4" style="fill:var(--sf-starlight)" opacity="0.5"/><circle cx="88.0" cy="294.0" r="1.4" style="fill:var(--sf-starlight)" opacity="0.49"/><circle cx="184.0" cy="282.0" r="1.3" style="fill:var(--sf-starlight)" opacity="0.36"/><circle cx="310.0" cy="296.0" r="1.0" style="fill:var(--sf-starlight)" opacity="0.42"/><circle cx="464.0" cy="284.0" r="0.9" style="fill:var(--sf-starlight)" opacity="0.41"/><circle cx="620.0" cy="268.0" r="1.0" style="fill:var(--sf-starlight)" opacity="0.42"/><circle cx="702.0" cy="118.0" r="1.3" style="fill:var(--sf-starlight)" opacity="0.44"/><circle cx="756.0" cy="186.0" r="1.1" style="fill:var(--sf-starlight)" opacity="0.4"/><circle cx="632.0" cy="148.0" r="1.1" style="fill:var(--sf-starlight)" opacity="0.58"/><circle cx="1266.0" cy="204.0" r="1.3" style="fill:var(--sf-starlight)" opacity="0.5"/>
+  </g>
+  <g class="drift-mid">
+    <circle class="tw" cx="66.0" cy="62.0" r="1.7" style="fill:var(--sf-starlight);transform-origin:66.0px 62.0px;animation-duration:2.8s;animation-delay:-0.5s"/><circle class="tw" cx="168.0" cy="36.0" r="2.1" style="fill:var(--sf-gold);transform-origin:168.0px 36.0px;animation-duration:3.3s;animation-delay:3.3s"/><circle class="tw" cx="274.0" cy="68.0" r="1.7" style="fill:var(--sf-starlight);transform-origin:274.0px 68.0px;animation-duration:3.8s;animation-delay:3.0s"/><circle class="tw" cx="386.0" cy="30.0" r="1.9" style="fill:var(--sf-starlight);transform-origin:386.0px 30.0px;animation-duration:4.4s;animation-delay:2.6s"/><circle class="tw" cx="536.0" cy="64.0" r="2.3" style="fill:var(--sf-gold);transform-origin:536.0px 64.0px;animation-duration:4.9s;animation-delay:2.2s"/><circle class="tw" cx="674.0" cy="72.0" r="2.0" style="fill:var(--sf-starlight);transform-origin:674.0px 72.0px;animation-duration:5.4s;animation-delay:1.9s"/><circle class="tw" cx="748.0" cy="88.0" r="2.0" style="fill:var(--sf-gold);transform-origin:748.0px 88.0px;animation-duration:2.8s;animation-delay:1.5s"/><circle class="tw" cx="836.0" cy="38.0" r="2.1" style="fill:var(--sf-starlight);transform-origin:836.0px 38.0px;animation-duration:3.3s;animation-delay:1.1s"/><circle class="tw" cx="902.0" cy="74.0" r="2.2" style="fill:var(--sf-starlight);transform-origin:902.0px 74.0px;animation-duration:3.8s;animation-delay:0.7s"/><circle class="tw" cx="1008.0" cy="48.0" r="2.1" style="fill:var(--sf-gold);transform-origin:1008.0px 48.0px;animation-duration:4.4s;animation-delay:0.4s"/><circle class="tw" cx="1088.0" cy="58.0" r="1.8" style="fill:var(--sf-starlight);transform-origin:1088.0px 58.0px;animation-duration:4.9s;animation-delay:0.0s"/><circle class="tw" cx="1162.0" cy="120.0" r="1.6" style="fill:var(--sf-gold);transform-origin:1162.0px 120.0px;animation-duration:5.4s;animation-delay:-0.4s"/><circle class="tw" cx="1224.0" cy="92.0" r="1.8" style="fill:var(--sf-starlight);transform-origin:1224.0px 92.0px;animation-duration:2.8s;animation-delay:3.5s"/><circle class="tw" cx="1282.0" cy="46.0" r="1.8" style="fill:var(--sf-starlight);transform-origin:1282.0px 46.0px;animation-duration:3.3s;animation-delay:3.1s"/><circle class="tw" cx="52.0" cy="258.0" r="1.7" style="fill:var(--sf-starlight);transform-origin:52.0px 258.0px;animation-duration:3.8s;animation-delay:2.7s"/><circle class="tw" cx="548.0" cy="252.0" r="2.3" style="fill:var(--sf-gold);transform-origin:548.0px 252.0px;animation-duration:4.4s;animation-delay:2.4s"/><circle class="tw" cx="664.0" cy="208.0" r="2.2" style="fill:var(--sf-starlight);transform-origin:664.0px 208.0px;animation-duration:4.9s;animation-delay:2.0s"/><circle class="tw" cx="776.0" cy="134.0" r="1.8" style="fill:var(--sf-starlight);transform-origin:776.0px 134.0px;animation-duration:5.4s;animation-delay:1.6s"/>
+  </g>
+  <g class="drift-near">
+    <path class="tw" d="M468.0 29.8L469.4 34.6L474.2 36.0L469.4 37.4L468.0 42.2L466.6 37.4L461.8 36.0L466.6 34.6Z" style="fill:var(--sf-starlight);transform-origin:468.0px 36.0px;animation-duration:3.4s;animation-delay:-0.8s"/><path class="tw" d="M718.0 48.0L719.8 54.2L726.0 56.0L719.8 57.8L718.0 64.0L716.2 57.8L710.0 56.0L716.2 54.2Z" style="fill:var(--sf-gold);transform-origin:718.0px 56.0px;animation-duration:4.2s;animation-delay:-1.9s"/><path class="tw" d="M852.0 80.4L853.3 84.7L857.6 86.0L853.3 87.3L852.0 91.6L850.7 87.3L846.4 86.0L850.7 84.7Z" style="fill:var(--sf-starlight);transform-origin:852.0px 86.0px;animation-duration:3.0s;animation-delay:-2.6s"/><path class="tw" d="M1106.0 128.8L1107.6 134.4L1113.2 136.0L1107.6 137.6L1106.0 143.2L1104.4 137.6L1098.8 136.0L1104.4 134.4Z" style="fill:var(--sf-gold);transform-origin:1106.0px 136.0px;animation-duration:4.6s;animation-delay:-1.2s"/><path class="tw" d="M596.0 96.8L597.2 100.8L601.2 102.0L597.2 103.2L596.0 107.2L594.8 103.2L590.8 102.0L594.8 100.8Z" style="fill:var(--sf-starlight);transform-origin:596.0px 102.0px;animation-duration:3.8s;animation-delay:-3.4s"/><path class="tw" d="M1174.0 41.6L1175.4 46.6L1180.4 48.0L1175.4 49.4L1174.0 54.4L1172.6 49.4L1167.6 48.0L1172.6 46.6Z" style="fill:var(--sf-starlight);transform-origin:1174.0px 48.0px;animation-duration:5.1s;animation-delay:-0.4s"/>
+  </g>
+
+  <!-- 3. Altgard distant voxel bastion silhouette -->
+  <g opacity="0.36" style="fill:var(--sf-slate)">
+    <path d="M520 320V288H560V272H592V284H636V264H668V250H684V264H704V276H748V290H796V320Z"/>
+    <path d="M1044 320V256H1064V224H1080V224V208H1096V224H1112V208H1128V224H1144V248H1172V232H1188V248H1200V320Z"/>
+  </g>
+  <!-- Distant bastion battlements & warm window slits -->
+  <g style="fill:var(--sf-slate-hi)" opacity="0.45">
+    <rect x="668" y="250" width="16" height="2"/>
+    <rect x="1080" y="208" width="16" height="2"/>
+    <rect x="1112" y="208" width="16" height="2"/>
+    <rect x="1064" y="224" width="16" height="2"/>
+    <rect x="1172" y="232" width="16" height="2"/>
+  </g>
+  <g style="fill:var(--sf-gold)" opacity="0.55">
+    <rect x="1098" y="236" width="4" height="8" rx="1"/>
+    <rect x="1122" y="236" width="4" height="8" rx="1"/>
+    <rect x="1108" y="256" width="5" height="9" rx="1" style="fill:var(--sf-ember)" opacity="0.8"/>
+    <rect x="674" y="264" width="3" height="6" rx="0.8"/>
+  </g>
+
+  <!-- Foreground stepped voxel horizon ledge -->
+  <path d="M0 320V304H260V296H580V288H694V274H754V256H790V242H854V246H996V238H1068V252H1134V268H1200V320Z" style="fill:var(--sf-shadow)"/>
+  <!-- Lantern-lit top bevel edges along the voxel terrace -->
+  <g fill="none" stroke-width="1.6" stroke-linecap="square">
+    <path d="M754 256H790M790 242H854M854 246H996M996 238H1068" style="stroke:var(--sf-gold)" opacity="0.48"/>
+    <path d="M0 304H260M260 296H580M580 288H694M694 274H754M1068 252H1134M1134 268H1200" style="stroke:var(--sf-slate-hi)" opacity="0.5"/>
+  </g>
+  <!-- Subtle stepped voxel block faces -->
+  <g stroke-width="1" opacity="0.7" style="fill:var(--sf-midnight);stroke:var(--sf-slate)">
+    <rect x="794" y="254" width="28" height="24"/>
+    <rect x="826" y="258" width="34" height="22"/>
+    <rect x="886" y="256" width="24" height="20"/>
+    <rect x="920" y="252" width="44" height="26"/>
+    <rect x="974" y="250" width="22" height="18"/>
+    <rect x="1028" y="254" width="30" height="28"/>
+  </g>
+  <!-- Warm light pool directly under the lantern -->
+  <ellipse cx="952" cy="246" rx="88" ry="11" fill="url(#groundPool)"/>
+
+  <!-- 4. Wrought-iron voxel lantern post & suspended Altgard Lantern -->
+  <g>
+    <rect x="1014" y="96" width="8" height="144" stroke-width="1" style="fill:var(--sf-midnight);stroke:var(--sf-slate-hi)"/>
+    <rect x="1008" y="232" width="20" height="10" rx="1.5" stroke-width="1" style="fill:var(--sf-slate);stroke:var(--sf-slate-hi)"/>
+    <path d="M1018 100V88Q1018 76 1004 76H968Q952 76 952 94V112" fill="none" style="stroke:var(--sf-slate-hi)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1014 128L988 94" fill="none" style="stroke:var(--sf-slate)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1018" cy="86" r="4" style="fill:var(--sf-gold)" opacity="0.85"/>
+    <circle cx="952" cy="112" r="3.2" fill="none" style="stroke:var(--sf-starlight)" stroke-width="1.5"/>
+  </g>
+
+  <!-- Glowing halo behind lantern -->
+  <g class="lglow">
+    <circle cx="952" cy="154" r="142" fill="url(#haloOuter)"/>
+    <circle cx="952" cy="154" r="64" fill="url(#haloInner)"/>
+  </g>
+
+  <!-- Suspended Altgard Lantern -->
+  <g class="lsway">
+    <!-- Top cap -->
+    <path d="M944 122H960L972 134H932Z" stroke-width="1" stroke-linejoin="round" style="fill:var(--sf-slate);stroke:var(--sf-starlight)"/>
+    <rect x="928" y="133" width="48" height="6" rx="1.5" stroke-width="1" style="fill:var(--sf-midnight);stroke:var(--sf-slate-hi)"/>
+    <!-- Luminous glass chamber -->
+    <rect x="934" y="139" width="36" height="40" rx="3" fill="url(#glassGrad)"/>
+    <!-- Inner flame -->
+    <path class="lflame" d="M952 145C958 152 961 159 959 166C958 171 955 174 952 174C949 174 946 171 945 166C943 159 946 152 952 145Z" style="fill:var(--sf-ember)"/>
+    <path class="lflame" d="M952 152C955 156 956 161 955 166C954.4 169 953.4 171 952 171C950.6 171 949.6 169 949 166C948 161 949 156 952 152Z" style="fill:var(--sf-starlight)"/>
+    <!-- Iron mullion bars -->
+    <rect x="934" y="139" width="36" height="40" rx="3" fill="none" style="stroke:var(--sf-midnight)" stroke-width="2.5"/>
+    <line x1="946" y1="139" x2="946" y2="179" style="stroke:var(--sf-midnight)" stroke-width="2"/>
+    <line x1="958" y1="139" x2="958" y2="179" style="stroke:var(--sf-midnight)" stroke-width="2"/>
+    <line x1="934" y1="159" x2="970" y2="159" style="stroke:var(--sf-midnight)" stroke-width="1.4" opacity="0.55"/>
+    <!-- Crisp starlight highlight on left glass edge -->
+    <line x1="939" y1="143" x2="939" y2="155" style="stroke:var(--sf-starlight)" stroke-width="1.4" stroke-linecap="round" opacity="0.75"/>
+    <!-- Base plinth & finial -->
+    <rect x="929" y="179" width="46" height="6" rx="1.5" stroke-width="1" style="fill:var(--sf-midnight);stroke:var(--sf-slate-hi)"/>
+    <path d="M936 185H968L958 193H946Z" stroke-width="0.9" style="fill:var(--sf-slate);stroke:var(--sf-slate-hi)"/>
+    <circle cx="952" cy="197" r="3" style="fill:var(--sf-gold)" opacity="0.85"/>
+  </g>
+
+  <!-- Rising ember motes -->
+  <g>
+    <circle class="em ea" cx="944.0" cy="138.0" r="2.0" style="fill:var(--sf-ember);animation-duration:4.6s;animation-delay:-0.6s"/><circle class="em eb" cx="956.0" cy="132.0" r="1.7" style="fill:var(--sf-gold);animation-duration:5.4s;animation-delay:-1.8s"/><circle class="em ec" cx="948.0" cy="126.0" r="1.4" style="fill:var(--sf-ember);animation-duration:4.2s;animation-delay:-2.9s"/><circle class="em eb" cx="962.0" cy="140.0" r="2.2" style="fill:var(--sf-gold);animation-duration:6.0s;animation-delay:-3.7s"/><circle class="em ea" cx="938.0" cy="146.0" r="1.5" style="fill:var(--sf-ember);animation-duration:4.9s;animation-delay:-4.4s"/><circle class="em ec" cx="952.0" cy="122.0" r="1.9" style="fill:var(--sf-gold);animation-duration:5.8s;animation-delay:-1.1s"/><circle class="em ea" cx="966.0" cy="128.0" r="1.3" style="fill:var(--sf-ember);animation-duration:6.4s;animation-delay:-2.3s"/>
+  </g>
+
+  <!-- 5. Expressive Stickman silhouette on Altgard voxel ledge -->
+  <g>
+    <!-- Ground contact shadow -->
+    <ellipse cx="826" cy="242" rx="24" ry="3.5" style="fill:var(--sf-midnight)" opacity="0.9"/>
+    <!-- Planted legs -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M826 206L812 225L810 241" style="stroke:var(--sf-starlight)" stroke-width="5.2"/>
+      <path d="M826 206L840 223L843 241" style="stroke:var(--sf-starlight)" stroke-width="5.2"/>
+      <path d="M827 206L841 223L844 241" style="stroke:var(--sf-gold)" stroke-width="1.6" opacity="0.75"/>
+    </g>
+    <!-- Gently animated upper body, scarf, head, and reaching arm -->
+    <g class="stick-float">
+      <!-- Fluttering ember scarf -->
+      <path class="scarf-wave" d="M824 176C810 176 798 182 786 178C794 186 806 189 822 184Z" style="fill:var(--sf-ember)" opacity="0.92"/>
+      <path class="scarf-wave" d="M821 180C809 184 798 193 790 198C800 196 812 190 824 184Z" style="fill:var(--sf-crimson)" opacity="0.85"/>
+      <!-- Torso & arms -->
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M826 172V206" style="stroke:var(--sf-starlight)" stroke-width="5.5"/>
+        <path d="M826 181L808 197" style="stroke:var(--sf-starlight)" stroke-width="4.4"/>
+        <!-- Right arm gently bent and reaching warmly toward the Altgard lantern -->
+        <path d="M826 180L846 184L869 166" style="stroke:var(--sf-starlight)" stroke-width="4.4"/>
+        <!-- Warm lantern rim-light -->
+        <path d="M828 172V206M827 179L846 183L869 165" style="stroke:var(--sf-gold)" stroke-width="1.7" opacity="0.85"/>
+      </g>
+      <!-- Open cupped hand toward the light -->
+      <circle cx="870.5" cy="164.5" r="2.6" style="fill:var(--sf-gold)" opacity="0.9"/>
+      <!-- Head tilted slightly up toward the lantern light -->
+      <circle cx="828" cy="154" r="14" stroke-width="4.2" style="fill:var(--sf-midnight);stroke:var(--sf-starlight)"/>
+      <path d="M834 141.5A14 14 0 0 1 838 163" fill="none" style="stroke:var(--sf-gold)" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+      <!-- Subtle glint eye facing lantern -->
+      <circle cx="835" cy="152.5" r="1.9" style="fill:var(--sf-gold)"/>
+    </g>
+  </g>
+
+  <!-- Subtle vignette edge framing -->
+  <rect width="1200" height="320" fill="url(#vignette)" pointer-events="none"/>
+
+  <!-- Subtle Starfield telemetry corner ticks -->
+  <g fill="none" style="stroke:var(--sf-slate-hi)" stroke-width="1.2" opacity="0.5">
+    <path d="M22 36V22H36"/>
+    <path d="M1164 22H1178V36"/>
+    <path d="M22 284V298H36"/>
+    <path d="M1164 298H1178V284"/>
+  </g>
+
+  <!-- 6. Typography — Left focal zone (x: 72-700) -->
+  <g>
+    <!-- Eyebrow pill -->
+    <rect x="72" y="58" width="212" height="28" rx="14" fill-opacity="0.85" stroke-width="1" style="fill:var(--sf-shadow);stroke:var(--sf-slate)"/>
+    <circle class="dot-pulse" cx="88" cy="72" r="3.5" style="fill:var(--sf-crimson)"/>
+    <text x="101" y="76.5" class="mono" font-size="11.5" font-weight="600" letter-spacing="1.6" style="fill:var(--sf-gold)">ALTGARD // STARFIELD</text>
+
+    <!-- Main display wordmark -->
+    <text x="70" y="172" class="sans" font-size="76" font-weight="800" letter-spacing="3.5" style="fill:var(--sf-starlight)">YUG</text>
+    <text x="272" y="170" class="sans" font-size="40" font-weight="300" letter-spacing="1.2" style="fill:var(--sf-gold)">/ DRArto</text>
+
+    <!-- Animated Starlight Rule -->
+    <rect x="72" y="198" width="286" height="3.5" rx="1.8" style="fill:var(--sf-slate)" opacity="0.78"/>
+    <g clip-path="url(#ruleClip)">
+      <rect class="sheen" x="72" y="198" width="220" height="3.5" fill="url(#sheenGrad)"/>
+    </g>
+    <circle cx="366" cy="199.8" r="2.2" style="fill:var(--sf-gold)" opacity="0.9"/>
+
+    <!-- Tagline -->
+    <text x="72" y="236" class="sans" font-size="18.5" font-weight="500" letter-spacing="0.3" style="fill:var(--sf-starlight)" opacity="0.92">Stickman Animator  &#183;  Voxel World-Builder  &#183;  Creator-Tool Maker</text>
+
+    <!-- Sub-meta -->
+    <text x="72" y="266" class="mono" font-size="13" letter-spacing="0.5" style="fill:var(--sf-starlight)" opacity="0.78">99 Projects  &#8226;  5 Creator Tools  &#8226;  World of Altgard</text>
+  </g>
+</g>
+
+<!-- Outer crisp frame stroke -->
+<rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.5" fill="none" style="stroke:var(--sf-slate)" stroke-width="1.5"/>
+</svg>

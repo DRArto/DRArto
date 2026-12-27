@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 48" width="720" height="48" role="img" aria-labelledby="tr-light-title tr-light-desc">
+<title id="tr-light-title">Yug's Creative Roles (light mode)</title>
+<desc id="tr-light-desc">Animated rotating roles: Stickman Animator (@stickman.timeline.tales), Voxel World-Builder (Altgard &amp; Voxel Boss Fights), Creator-Tool Maker (5 Tools Built for Creators), and Maker of 99 Projects.</desc>
+<style>
+  :root {
+    --sf-midnight: #1F2C41;
+    --sf-slate: #334A73;
+    --sf-starlight: #D5DAD7;
+    --sf-gold: #D3A54F;
+    --sf-ember: #D35F3F;
+    --sf-crimson: #B72B3C;
+    --sf-shadow: #151F2E;
+    --sf-slate-hi: #445F8F;
+    --sf-light-surface: #ECEFED;
+  }
+  .mono {
+    font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 16.5px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+  }
+  .role { opacity: 0; }
+  .r1 { opacity: 1; animation: role1 16s linear infinite; }
+  .r2 { animation: role2 16s linear infinite; }
+  .r3 { animation: role3 16s linear infinite; }
+  .r4 { animation: role4 16s linear infinite; }
+  .w1 { transform-origin: 108px 0px; animation: typingReveal1 16s steps(28, end) infinite; }
+  .w2 { transform-origin: 108px 0px; animation: typingReveal2 16s steps(30, end) infinite; }
+  .w3 { transform-origin: 108px 0px; animation: typingReveal3 16s steps(29, end) infinite; }
+  .w4 { transform-origin: 108px 0px; animation: typingReveal4 16s steps(32, end) infinite; }
+  .cursor { animation: blink 0.8s steps(1) infinite, curPos 16s linear infinite; }
+
+  @keyframes role1 {
+    0%, 24.4% { opacity: 1; }
+    25%, 100% { opacity: 0; }
+  }
+  @keyframes role2 {
+    0%, 24.9% { opacity: 0; }
+    25%, 49.4% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+  @keyframes role3 {
+    0%, 49.9% { opacity: 0; }
+    50%, 74.4% { opacity: 1; }
+    75%, 100% { opacity: 0; }
+  }
+  @keyframes role4 {
+    0%, 74.9% { opacity: 0; }
+    75%, 99.4% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  @keyframes typingReveal1 {
+    0% { transform: scaleX(0); }
+    4.5%, 22% { transform: scaleX(1); }
+    24.5%, 100% { transform: scaleX(0); }
+  }
+  @keyframes typingReveal2 {
+    0%, 25% { transform: scaleX(0); }
+    29.5%, 47% { transform: scaleX(1); }
+    49.5%, 100% { transform: scaleX(0); }
+  }
+  @keyframes typingReveal3 {
+    0%, 50% { transform: scaleX(0); }
+    54.5%, 72% { transform: scaleX(1); }
+    74.5%, 100% { transform: scaleX(0); }
+  }
+  @keyframes typingReveal4 {
+    0%, 75% { transform: scaleX(0); }
+    79.5%, 97% { transform: scaleX(1); }
+    99.5%, 100% { transform: scaleX(0); }
+  }
+  @keyframes blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+  @keyframes curPos {
+    0% { transform: translateX(0px); }
+    4.5%, 22% { transform: translateX(414px); }
+    24.5%, 25% { transform: translateX(0px); }
+    29.5%, 47% { transform: translateX(460px); }
+    49.5%, 50% { transform: translateX(0px); }
+    54.5%, 72% { transform: translateX(442px); }
+    74.5%, 75% { transform: translateX(0px); }
+    79.5%, 97% { transform: translateX(497px); }
+    99.5%, 100% { transform: translateX(0px); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+    .r1 { opacity: 1 !important; }
+    .r2, .r3, .r4 { opacity: 0 !important; }
+    .w1 { transform: scaleX(1) !important; }
+    .cursor { transform: translateX(414px) !important; opacity: 1 !important; }
+  }
+</style>
+<defs>
+  <clipPath id="clip1"><rect class="w1" x="108" y="0" width="510" height="48"/></clipPath>
+  <clipPath id="clip2"><rect class="w2" x="108" y="0" width="510" height="48"/></clipPath>
+  <clipPath id="clip3"><rect class="w3" x="108" y="0" width="510" height="48"/></clipPath>
+  <clipPath id="clip4"><rect class="w4" x="108" y="0" width="510" height="48"/></clipPath>
+</defs>
+
+<!-- Subtle bottom baseline rail -->
+<line x1="68" y1="42" x2="652" y2="42" stroke="#334A73" stroke-width="1" opacity="0.32"/>
+
+<!-- Terminal prompt chevron -->
+<path d="M84 16L93 23L84 30" fill="none" stroke="#334A73" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- 4 Grounded Rotating Roles -->
+<g class="role r1" clip-path="url(#clip1)">
+  <text x="110" y="29" class="mono" fill="#1F2C41">Stickman Animator — @stickman.timeline.tales</text>
+</g>
+<g class="role r2" clip-path="url(#clip2)">
+  <text x="110" y="29" class="mono" fill="#1F2C41">Voxel World-Builder — Altgard &amp; Voxel Boss Fights</text>
+</g>
+<g class="role r3" clip-path="url(#clip3)">
+  <text x="110" y="29" class="mono" fill="#1F2C41">Creator-Tool Maker — 5 Tools Built for Creators</text>
+</g>
+<g class="role r4" clip-path="url(#clip4)">
+  <text x="110" y="29" class="mono" fill="#1F2C41">Maker of 99 Projects — Forging Ideas in the Starfield</text>
+</g>
+
+<!-- Blinking Starfield terminal cursor -->
+<rect class="cursor" x="110" y="13" width="3" height="21" rx="1" fill="#B72B3C"/>
+</svg>

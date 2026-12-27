@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-labelledby="il-title il-desc">
+<title id="il-title">Altgard Lantern Icon</title>
+<desc id="il-desc">Crisp glowing gold and ember iron lantern emblem from Altgard.</desc>
+<style>
+  :root {
+    --sf-midnight: #1F2C41;
+    --sf-slate: #334A73;
+    --sf-starlight: #D5DAD7;
+    --sf-gold: #D3A54F;
+    --sf-ember: #D35F3F;
+    --sf-crimson: #B72B3C;
+    --sf-shadow: #151F2E;
+    --sf-slate-hi: #445F8F;
+    --sf-light-surface: #ECEFED;
+  }
+</style>
+<defs>
+  <radialGradient id="ilGlow" cx="50%" cy="54%" r="50%">
+    <stop offset="0%" stop-color="#D3A54F" stop-opacity="0.45"/>
+    <stop offset="65%" stop-color="#D35F3F" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#D3A54F" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ilGlass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#D5DAD7"/>
+    <stop offset="38%" stop-color="#D3A54F"/>
+    <stop offset="100%" stop-color="#D35F3F"/>
+  </linearGradient>
+</defs>
+<circle cx="12" cy="13" r="11" fill="url(#ilGlow)"/>
+<circle cx="12" cy="3.5" r="1.6" fill="none" style="stroke:var(--sf-slate-hi)" stroke-width="1.3"/>
+<path d="M8.5 6H15.5L18.5 9H5.5Z" stroke-width="1" stroke-linejoin="round" style="fill:var(--sf-slate);stroke:var(--sf-midnight)"/>
+<rect x="6.8" y="9" width="10.4" height="9.2" rx="1.6" fill="url(#ilGlass)" style="stroke:var(--sf-midnight)" stroke-width="1.3"/>
+<path d="M12 10.6C13.6 12.4 14.1 14 13.5 15.6C13.1 16.5 12.6 17 12 17C11.4 17 10.9 16.5 10.5 15.6C9.9 14 10.4 12.4 12 10.6Z" style="fill:var(--sf-ember)"/>
+<circle cx="12" cy="14.7" r="1.1" style="fill:var(--sf-starlight)"/>
+<line x1="9.4" y1="9.5" x2="9.4" y2="17.8" style="stroke:var(--sf-midnight)" stroke-width="1" opacity="0.65"/>
+<line x1="14.6" y1="9.5" x2="14.6" y2="17.8" style="stroke:var(--sf-midnight)" stroke-width="1" opacity="0.65"/>
+<rect x="5.5" y="18.2" width="13" height="2.4" rx="1" stroke-width="0.9" style="fill:var(--sf-slate);stroke:var(--sf-midnight)"/>
+<path d="M8 20.6H16L14 22.5H10Z" style="fill:var(--sf-midnight)"/>
+</svg>

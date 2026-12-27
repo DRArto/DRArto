@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-labelledby="dv-light-title dv-light-desc">
+<title id="dv-light-title">Altgard Lantern Divider (light mode)</title>
+<desc id="dv-light-desc">Horizontal starlight divider with a subtle animated wave and glowing miniature lantern at the center.</desc>
+<style>
+  :root {
+    --sf-midnight: #1F2C41;
+    --sf-slate: #334A73;
+    --sf-starlight: #D5DAD7;
+    --sf-gold: #D3A54F;
+    --sf-ember: #D35F3F;
+    --sf-crimson: #B72B3C;
+    --sf-shadow: #151F2E;
+    --sf-slate-hi: #445F8F;
+    --sf-light-surface: #ECEFED;
+  }
+  .wave { animation: dividerWave 10s linear infinite; }
+  @keyframes dividerWave {
+    0% { transform: translateX(0px); }
+    100% { transform: translateX(-600px); }
+  }
+  .lglow { transform-origin: 600px 14px; animation: lanternGlowPulse 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate; }
+  @keyframes lanternGlowPulse {
+    0% { opacity: 0.55; transform: scale(0.92); }
+    100% { opacity: 1; transform: scale(1.1); }
+  }
+  .tw { transform-origin: 548px 14px; animation: starTwinkle 3.4s ease-in-out infinite alternate; }
+  .tw2 { transform-origin: 652px 14px; animation: starTwinkle 3.8s ease-in-out infinite alternate; animation-delay: -1.6s; }
+  @keyframes starTwinkle {
+    0% { opacity: 0.25; transform: scale(0.8); }
+    100% { opacity: 1; transform: scale(1.15); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+</style>
+<defs>
+  <linearGradient id="dvLineL-light" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#334A73" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#334A73" stop-opacity="0.55"/>
+  </linearGradient>
+  <linearGradient id="dvLineR-light" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#334A73" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#334A73" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="dvHalo-light" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#D3A54F" stop-opacity="0.2"/>
+    <stop offset="100%" stop-color="#D3A54F" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="dvWaveClip-light">
+    <rect x="260" y="0" width="680" height="28"/>
+  </clipPath>
+</defs>
+
+<!-- Tapered horizontal hairlines -->
+<line x1="60" y1="14" x2="578" y2="14" stroke="url(#dvLineL-light)" stroke-width="1.2"/>
+<line x1="622" y1="14" x2="1140" y2="14" stroke="url(#dvLineR-light)" stroke-width="1.2"/>
+
+<!-- Subtle scrolling starlight wave -->
+<g clip-path="url(#dvWaveClip-light)">
+  <path class="wave" d="M0 14 Q75 6 150 14 T300 14 T450 14 T600 14 T750 14 T900 14 T1050 14 T1200 14 T1350 14 T1500 14 T1650 14 T1800 14" fill="none" stroke="#334A73" stroke-width="0.9" opacity="0.28"/>
+</g>
+
+<!-- Flanking 4-point starlight glints -->
+<path class="tw" d="M548.0 9.6L549.0 13.0L552.4 14.0L549.0 15.0L548.0 18.4L547.0 15.0L543.6 14.0L547.0 13.0Z" fill="#1F2C41"/>
+<path class="tw2" d="M652.0 9.6L653.0 13.0L656.4 14.0L653.0 15.0L652.0 18.4L651.0 15.0L647.6 14.0L651.0 13.0Z" fill="#1F2C41"/>
+
+<!-- Center miniature Altgard lantern -->
+<circle class="lglow" cx="600" cy="14" r="13" fill="url(#dvHalo-light)"/>
+<path d="M597 8H603L606 11H594Z" fill="#1F2C41"/>
+<rect x="595" y="11" width="10" height="8" rx="1.4" style="fill:var(--sf-gold)" stroke="#1F2C41" stroke-width="1.1"/>
+<circle cx="600" cy="15" r="2.2" style="fill:var(--sf-ember)"/>
+<rect x="594" y="19" width="12" height="2" rx="0.8" fill="#1F2C41"/>
+<circle cx="600" cy="6.2" r="1.4" fill="none" stroke="#1F2C41" stroke-width="1"/>
+</svg>

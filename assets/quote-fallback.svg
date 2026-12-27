@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 210" width="540" height="210" role="img" aria-labelledby="qf-title qf-desc">
+<title id="qf-title">Starfield Workshop Quotes</title>
+<desc id="qf-desc">Self-hosted Starfield quote card cycling three original craft quotes, starting with: A lantern that never goes out — stickman by stickman, boss by boss.</desc>
+<style>
+  :root {
+    --sf-midnight: #1F2C41;
+    --sf-slate: #334A73;
+    --sf-starlight: #D5DAD7;
+    --sf-gold: #D3A54F;
+    --sf-ember: #D35F3F;
+    --sf-crimson: #B72B3C;
+    --sf-shadow: #151F2E;
+    --sf-slate-hi: #445F8F;
+    --sf-light-surface: #ECEFED;
+  }
+  .serif { font-family: Georgia, 'Times New Roman', serif; }
+  .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .q { opacity: 0; }
+  .q1 { opacity: 1; animation: q1 18s ease-in-out infinite; }
+  .q2 { animation: q2 18s ease-in-out infinite; }
+  .q3 { animation: q3 18s ease-in-out infinite; }
+  @keyframes q1 {
+    0%, 28% { opacity: 1; transform: translateY(0px); }
+    33%, 95% { opacity: 0; transform: translateY(-4px); }
+    100% { opacity: 1; transform: translateY(0px); }
+  }
+  @keyframes q2 {
+    0%, 30% { opacity: 0; transform: translateY(4px); }
+    35%, 62% { opacity: 1; transform: translateY(0px); }
+    67%, 100% { opacity: 0; transform: translateY(-4px); }
+  }
+  @keyframes q3 {
+    0%, 64% { opacity: 0; transform: translateY(4px); }
+    69%, 95% { opacity: 1; transform: translateY(0px); }
+    100% { opacity: 0; transform: translateY(-4px); }
+  }
+  .d1 { fill: var(--sf-gold); animation: d1 18s linear infinite; }
+  .d2 { fill: var(--sf-slate); animation: d2 18s linear infinite; }
+  .d3 { fill: var(--sf-slate); animation: d3 18s linear infinite; }
+  @keyframes d1 {
+    0%, 32% { fill: var(--sf-gold); }
+    33%, 99% { fill: var(--sf-slate); }
+  }
+  @keyframes d2 {
+    0%, 32% { fill: var(--sf-slate); }
+    33%, 66% { fill: var(--sf-gold); }
+    67%, 100% { fill: var(--sf-slate); }
+  }
+  @keyframes d3 {
+    0%, 66% { fill: var(--sf-slate); }
+    67%, 99% { fill: var(--sf-gold); }
+  }
+  .spark { transform-origin: 492px 44px; animation: lanternGlowPulse 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate; }
+  @keyframes lanternGlowPulse {
+    0% { opacity: 0.52; transform: scale(0.92); }
+    100% { opacity: 0.98; transform: scale(1.1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .q1 { opacity: 1 !important; transform: none !important; }
+    .q2, .q3 { opacity: 0 !important; }
+    .d1 { fill: var(--sf-gold) !important; }
+  }
+</style>
+<defs>
+  <linearGradient id="qfBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#151F2E"/>
+    <stop offset="60%" stop-color="#1F2C41"/>
+    <stop offset="100%" stop-color="#334A73" stop-opacity="0.65"/>
+  </linearGradient>
+  <radialGradient id="qfHalo" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#D3A54F" stop-opacity="0.34"/>
+    <stop offset="100%" stop-color="#D3A54F" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<rect x="0.75" y="0.75" width="538.5" height="208.5" rx="15.5" fill="url(#qfBg)" style="stroke:var(--sf-slate)" stroke-width="1.5"/>
+
+<!-- Corner micro accents -->
+<text x="28" y="64" class="serif" font-size="68" style="fill:var(--sf-gold)" opacity="0.28">&#8220;</text>
+<g class="spark">
+  <circle cx="492" cy="44" r="24" fill="url(#qfHalo)"/>
+  <path d="M492.0 37.5L493.5 42.5L498.5 44.0L493.5 45.5L492.0 50.5L490.5 45.5L485.5 44.0L490.5 42.5Z" style="fill:var(--sf-gold)"/>
+  <circle cx="492" cy="44" r="1.8" style="fill:var(--sf-ember)"/>
+</g>
+<circle cx="58" cy="176" r="1.2" style="fill:var(--sf-starlight)" opacity="0.45"/>
+<circle cx="468" cy="166" r="1.4" style="fill:var(--sf-starlight)" opacity="0.4"/>
+<circle cx="426" cy="34" r="1.1" style="fill:var(--sf-gold)" opacity="0.5"/>
+
+<!-- Eyebrow -->
+<text x="270" y="38" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="2" style="fill:var(--sf-gold)" opacity="0.85">LANTERN NOTES // QUOTE</text>
+
+<!-- Quote 1 (original from DRArto/DRArto existing quote.svg) -->
+<g class="q q1">
+  <text x="270" y="88" text-anchor="middle" class="serif" font-size="19.5" font-style="italic" style="fill:var(--sf-starlight)">&#8220;A lantern that never goes out &#8212;</text>
+  <text x="270" y="117" text-anchor="middle" class="serif" font-size="19.5" font-style="italic" style="fill:var(--sf-gold)">stickman by stickman, boss by boss.&#8221;</text>
+  <text x="270" y="152" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" style="fill:var(--sf-gold)">&#8212; YUG &#183; DRArto</text>
+</g>
+
+<!-- Quote 2 -->
+<g class="q q2">
+  <text x="270" y="88" text-anchor="middle" class="serif" font-size="18.5" font-style="italic" style="fill:var(--sf-starlight)">&#8220;Build the world one frame, one voxel,</text>
+  <text x="270" y="117" text-anchor="middle" class="serif" font-size="18.5" font-style="italic" style="fill:var(--sf-gold)">and one honest commit at a time.&#8221;</text>
+  <text x="270" y="152" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" style="fill:var(--sf-gold)">&#8212; ALTGARD WORKSHOP</text>
+</g>
+
+<!-- Quote 3 -->
+<g class="q q3">
+  <text x="270" y="88" text-anchor="middle" class="serif" font-size="18.5" font-style="italic" style="fill:var(--sf-starlight)">&#8220;Good tools clear the dark so creators</text>
+  <text x="270" y="117" text-anchor="middle" class="serif" font-size="18.5" font-style="italic" style="fill:var(--sf-gold)">can focus on the story.&#8221;</text>
+  <text x="270" y="152" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" style="fill:var(--sf-gold)">&#8212; STARFIELD NOTES</text>
+</g>
+
+<!-- Cycle indicator dots -->
+<circle class="d1" cx="256" cy="182" r="3"/>
+<circle class="d2" cx="270" cy="182" r="3"/>
+<circle class="d3" cx="284" cy="182" r="3"/>
+</svg>
