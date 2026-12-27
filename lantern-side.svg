@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="520" viewBox="0 0 600 520">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#334A73"/><stop offset="1" stop-color="#1F2C41"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#D3A54F"/><stop offset="1" stop-color="#D3A54F" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="520" rx="24" fill="url(#g)"/>
+<g fill="#D5DAD7"><circle cx="70" cy="70" r="3"/><circle cx="180" cy="45" r="2"/><circle cx="470" cy="80" r="3"/><circle cx="530" cy="180" r="2"/><path d="M500 60l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#D3A54F"/></g>
+<circle cx="300" cy="210" r="170" fill="url(#glow)" opacity=".45"/>
+<!-- voxel hero blocks -->
+<g><rect x="255" y="150" width="90" height="90" fill="#D3A54F"/><rect x="275" y="185" width="14" height="14" fill="#1F2C41"/><rect x="312" y="185" width="14" height="14" fill="#1F2C41"/><rect x="240" y="240" width="120" height="110" fill="#334A73"/><rect x="240" y="240" width="120" height="24" fill="#B72B3C"/><rect x="255" y="350" width="38" height="90" fill="#1F2C41"/><rect x="308" y="350" width="38" height="90" fill="#1F2C41"/></g>
+<!-- lantern -->
+<g><rect x="395" y="260" width="54" height="70" rx="8" fill="#D35F3F"/><rect x="408" y="275" width="28" height="40" fill="#D3A54F"/><path d="M405 260q17-28 34 0" stroke="#D5DAD7" stroke-width="6" fill="none"/></g>
+<!-- stickman -->
+<g stroke="#D5DAD7" stroke-width="9" stroke-linecap="round" fill="none"><circle cx="145" cy="210" r="34"/><path d="M145 244v95M145 275l-48 42M145 275l52 30M145 339l-42 82M145 339l46 82"/></g>
+<text x="300" y="490" text-anchor="middle" font-family="Arial" font-size="22" letter-spacing="4" fill="#D5DAD7">ONE HERO. ENDLESS BOSSES.</text>
+</svg>
