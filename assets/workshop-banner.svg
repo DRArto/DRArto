@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Yug workshop">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05090f"/><stop offset=".55" stop-color="#0b1622"/><stop offset="1" stop-color="#1a0d0d"/></linearGradient>
+<radialGradient id="core"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#bffcff"/><stop offset=".7" stop-color="#37d5f2"/><stop offset="1" stop-color="#37d5f2" stop-opacity="0"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="380" fill="url(#bg)"/>
+<g stroke="#1e3a4a" stroke-width="1"><path d="M0 0V380"/><path d="M60 0V380"/><path d="M120 0V380"/><path d="M180 0V380"/><path d="M240 0V380"/><path d="M300 0V380"/><path d="M360 0V380"/><path d="M420 0V380"/><path d="M480 0V380"/><path d="M540 0V380"/><path d="M600 0V380"/><path d="M660 0V380"/><path d="M720 0V380"/><path d="M780 0V380"/><path d="M840 0V380"/><path d="M900 0V380"/><path d="M960 0V380"/><path d="M1020 0V380"/><path d="M1080 0V380"/><path d="M1140 0V380"/><path d="M1200 0V380"/><path d="M0 0H1200"/><path d="M0 60H1200"/><path d="M0 120H1200"/><path d="M0 180H1200"/><path d="M0 240H1200"/><path d="M0 300H1200"/><path d="M0 360H1200"/></g>
+<g fill="none" stroke="#37d5f2" opacity=".85">
+<circle cx="190" cy="190" r="132" stroke-width="2" stroke-dasharray="18 10"/>
+<circle cx="190" cy="190" r="108" stroke-width="10" stroke="#17384a"/>
+<circle cx="190" cy="190" r="92" stroke-width="3"/>
+</g>
+<g filter="url(#glow)"><circle cx="190" cy="190" r="78" fill="url(#core)" opacity=".95"/>
+<g fill="#dffcff"><rect x="182" y="112" width="16" height="34" rx="4" transform="rotate(0 190 190)"/><rect x="182" y="112" width="16" height="34" rx="4" transform="rotate(36 190 190)"/><rect x="182" y="112" width="16" height="34" rx="4" transform="rotate(72 190 190)"/><rect x="182" y="112" width="16" height="34" rx="4" transform="rotate(108 190 190)"/><rect x="182" y="112" width="16" height="34" rx="4" transform="rotate(144 190 190)"/><rect x="182" y="112" width="16" height="34" rx="4" transform="rotate(180 190 190)"/><rect x="182" y="112" width="16" height="34" rx="4" transform="rotate(216 190 190)"/><rect x="182" y="112" width="16" height="34" rx="4" transform="rotate(252 190 190)"/><rect x="182" y="112" width="16" height="34" rx="4" transform="rotate(288 190 190)"/><rect x="182" y="112" width="16" height="34" rx="4" transform="rotate(324 190 190)"/></g>
+<circle cx="190" cy="190" r="34" fill="#eaffff"/><circle cx="190" cy="190" r="34" fill="none" stroke="#37d5f2" stroke-width="4"/></g>
+<text x="390" y="105" font-family="Arial Black,Arial" font-size="30" letter-spacing="8" fill="#f5c518">YUG PRATAP SINGH RAJAWAT</text>
+<text x="386" y="185" font-family="Arial Black,Arial" font-size="82" letter-spacing="2" fill="#f4fbff">THE WORKSHOP</text>
+<text x="390" y="232" font-family="Arial" font-size="27" fill="#9feaff">Creator tools · Voxel worlds · Stickman stories · Big Data</text>
+<g font-family="Consolas,monospace" font-size="19">
+<rect x="390" y="262" width="300" height="42" rx="6" fill="#0e2233" stroke="#37d5f2"/><text x="410" y="290" fill="#7df9ff">● SYSTEMS ONLINE</text>
+<rect x="710" y="262" width="300" height="42" rx="6" fill="#2a0d0d" stroke="#b71313"/><text x="730" y="290" fill="#ffb3ab">◆ BUILD · TEST · SHIP</text>
+</g>
+<g opacity=".9"><path d="M1020 380 L1060 250 L1100 380 Z" fill="#111c26" stroke="#37d5f2"/><path d="M1090 380 L1130 230 L1170 380 Z" fill="#1c1111" stroke="#f5c518"/><circle cx="1060" cy="300" r="12" fill="#7df9ff" filter="url(#glow)"/><circle cx="1130" cy="285" r="12" fill="#f5c518" filter="url(#glow)"/></g>
+<rect y="368" width="1200" height="12" fill="#b71313"/><rect y="368" width="760" height="12" fill="#f5c518"/>
+</svg>

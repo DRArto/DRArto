@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330"><rect width="1200" height="330" fill="#05090f"/><text x="600" y="38" text-anchor="middle" font-family="Arial Black,Arial" font-size="28" letter-spacing="6" fill="#7df9ff">HALL OF TOOLS</text><g><rect x="30" y="55" width="204" height="245" rx="14" fill="#0d1824" stroke="#37d5f2" stroke-width="2"/>
+<path d="M82 245 L102 130 L132 105 L162 130 L182 245 Z" fill="#162635" stroke="#f5c518" stroke-width="2"/>
+<circle cx="132" cy="175" r="17" fill="#bffcff"/><circle cx="132" cy="175" r="27" fill="none" stroke="#37d5f2" stroke-width="3"/>
+<rect x="102" y="118" width="60" height="10" rx="5" fill="#b71313"/>
+<text x="132" y="88" text-anchor="middle" font-family="Arial Black,Arial" font-size="22" fill="#f5c518">MK-I</text>
+<text x="132" y="272" text-anchor="middle" font-family="Arial Black,Arial" font-size="16" fill="#fff">HOOK LAB</text>
+<text x="132" y="293" text-anchor="middle" font-family="Arial" font-size="15" fill="#9feaff">hooks</text></g><g><rect x="264" y="55" width="204" height="245" rx="14" fill="#0d1824" stroke="#37d5f2" stroke-width="2"/>
+<path d="M316 245 L336 130 L366 105 L396 130 L416 245 Z" fill="#162635" stroke="#f5c518" stroke-width="2"/>
+<circle cx="366" cy="175" r="17" fill="#bffcff"/><circle cx="366" cy="175" r="27" fill="none" stroke="#37d5f2" stroke-width="3"/>
+<rect x="336" y="118" width="60" height="10" rx="5" fill="#b71313"/>
+<text x="366" y="88" text-anchor="middle" font-family="Arial Black,Arial" font-size="22" fill="#f5c518">MK-II</text>
+<text x="366" y="272" text-anchor="middle" font-family="Arial Black,Arial" font-size="16" fill="#fff">CHARACTER LOCK</text>
+<text x="366" y="293" text-anchor="middle" font-family="Arial" font-size="15" fill="#9feaff">consistency</text></g><g><rect x="498" y="55" width="204" height="245" rx="14" fill="#0d1824" stroke="#37d5f2" stroke-width="2"/>
+<path d="M550 245 L570 130 L600 105 L630 130 L650 245 Z" fill="#162635" stroke="#f5c518" stroke-width="2"/>
+<circle cx="600" cy="175" r="17" fill="#bffcff"/><circle cx="600" cy="175" r="27" fill="none" stroke="#37d5f2" stroke-width="3"/>
+<rect x="570" y="118" width="60" height="10" rx="5" fill="#b71313"/>
+<text x="600" y="88" text-anchor="middle" font-family="Arial Black,Arial" font-size="22" fill="#f5c518">MK-III</text>
+<text x="600" y="272" text-anchor="middle" font-family="Arial Black,Arial" font-size="16" fill="#fff">STORYBOARD</text>
+<text x="600" y="293" text-anchor="middle" font-family="Arial" font-size="15" fill="#9feaff">shot plans</text></g><g><rect x="732" y="55" width="204" height="245" rx="14" fill="#0d1824" stroke="#37d5f2" stroke-width="2"/>
+<path d="M784 245 L804 130 L834 105 L864 130 L884 245 Z" fill="#162635" stroke="#f5c518" stroke-width="2"/>
+<circle cx="834" cy="175" r="17" fill="#bffcff"/><circle cx="834" cy="175" r="27" fill="none" stroke="#37d5f2" stroke-width="3"/>
+<rect x="804" y="118" width="60" height="10" rx="5" fill="#b71313"/>
+<text x="834" y="88" text-anchor="middle" font-family="Arial Black,Arial" font-size="22" fill="#f5c518">MK-IV</text>
+<text x="834" y="272" text-anchor="middle" font-family="Arial Black,Arial" font-size="16" fill="#fff">CAPTION PACK</text>
+<text x="834" y="293" text-anchor="middle" font-family="Arial" font-size="15" fill="#9feaff">comments</text></g><g><rect x="966" y="55" width="204" height="245" rx="14" fill="#0d1824" stroke="#37d5f2" stroke-width="2"/>
+<path d="M1018 245 L1038 130 L1068 105 L1098 130 L1118 245 Z" fill="#162635" stroke="#f5c518" stroke-width="2"/>
+<circle cx="1068" cy="175" r="17" fill="#bffcff"/><circle cx="1068" cy="175" r="27" fill="none" stroke="#37d5f2" stroke-width="3"/>
+<rect x="1038" y="118" width="60" height="10" rx="5" fill="#b71313"/>
+<text x="1068" y="88" text-anchor="middle" font-family="Arial Black,Arial" font-size="22" fill="#f5c518">MK-V</text>
+<text x="1068" y="272" text-anchor="middle" font-family="Arial Black,Arial" font-size="16" fill="#fff">RETENTION AUDIT</text>
+<text x="1068" y="293" text-anchor="middle" font-family="Arial" font-size="15" fill="#9feaff">retention</text></g></svg>
