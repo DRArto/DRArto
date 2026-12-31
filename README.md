@@ -1,55 +1,53 @@
 <div align="center">
-<img src="assets/workshop-banner.svg" width="100%" alt="Yug's Workshop — arc-reactor glow, holographic HUD, creator tools, voxel worlds, stickman stories and Big Data"/>
+<img src="assets/terminal-panel.svg" width="100%" alt="Yug Workshop Terminal — Developer Architect clearance panel, arc-reactor core, workshop hall with robotic arms and five creator-tool bays MK-I to MK-V"/>
 <img src="assets/workshop-palette.svg" width="100%" alt="Workshop palette: Reactor Cyan #7DF9FF, HUD Blue #1E90FF, Hot-Rod Red #B71313, Armor Gold #F5C518, Gunmetal #0B1117, Steel #2A343C"/>
 <img src="https://komarev.com/ghpvc/?username=DRArto&label=Workshop%20visitors&color=1E90FF&style=flat" alt="Profile views"/>
 </div>
 
-## 🔵 HUD — Systems Status
+## 🦾 ARMOR PROTOTYPES // ACTIVE REPOSITORIES
 
-| System | Status |
+| Prototype | System | Status |
+|---|---|---|
+| **MK-I** 🎣 [reel-hook-lab](https://github.com/DRArto/reel-hook-lab) | Python · Generate + score Reel/Shorts hooks · ⭐ 1 | `[ONLINE]` [How to use →](https://github.com/DRArto/reel-hook-lab#how-to-use) |
+| **MK-II** 🔒 [character-lock-prompt-kit](https://github.com/DRArto/character-lock-prompt-kit) | Python · Keep AI characters identical every frame · ⭐ 1 | `[ONLINE]` [How to use →](https://github.com/DRArto/character-lock-prompt-kit#how-to-use) |
+| **MK-III** 🎬 [storyboard-shot-planner](https://github.com/DRArto/storyboard-shot-planner) | Python · Script → timed shot list · ⭐ 1 | `[ONLINE]` [How to use →](https://github.com/DRArto/storyboard-shot-planner#how-to-use) |
+| **MK-IV** 💬 [caption-comment-pack](https://github.com/DRArto/caption-comment-pack) | Python · Captions + pinned-comment votes · ⭐ 1 | `[ONLINE]` [How to use →](https://github.com/DRArto/caption-comment-pack#how-to-use) |
+| **MK-V** 📈 [reel-retention-audit](https://github.com/DRArto/reel-retention-audit) | Python · Score a script before you render · ⭐ 1 | `[ONLINE]` [How to use →](https://github.com/DRArto/reel-retention-audit#how-to-use) |
+| **ASSEMBLY** 📰 [news-aggregator](https://github.com/DRArto/news-aggregator) | Python · Day 10 of 99 projects · ⭐ 0 | `[TESTING]` [How to use →](https://github.com/DRArto/news-aggregator#how-to-use) |
+
+## 🔵 WORKSHOP TELEMETRY & SYSTEM DIAGNOSTICS
+
+<div align="center">
+<img src="assets/telemetry.svg" width="100%" alt="Workshop telemetry blueprint strip — robotic arm, reactor core, assembly line, HUD diagnostic and retention wave"/>
+</div>
+
+| System | Reading |
 |---|---|
 | 🧑‍🔧 Engineer | **Yug Pratap Singh Rajawat** — creator + tool builder, India |
-| ⭐ Power core | **12 stars** across 19 repos · 5 creator tools at 1 star each |
-| 🛠️ Suit bay | 5 free creator tools, each with step-by-step How to use |
-| 📅 Assembly line | **99 projects, one per day** — Day 10 shipped |
-| 🎬 Field tests | [@stickman.timeline.tales](https://www.instagram.com/stickman.timeline.tales/) · [Voxel Boss Fights](https://www.youtube.com/@VoxelBossFights) |
-| 🎓 Lab training | Sem 4 — Big Data Analytics, EDA, Data Viz & BI, Operations Research, Cyber Laws |
+| ⭐ Power core | **12 stars** across **19 repos** · 5 creator tools at 1 star each |
+| 📅 Assembly line | **99 projects, one per day** — Day 10 shipped, Issue → branch → PR → squash |
+| 🎬 Field tests | [@stickman.timeline.tales](https://www.instagram.com/stickman.timeline.tales/) · [Voxel Boss Fights](https://www.youtube.com/@VoxelBossFights) — Altgard, 20-day season |
+| 🎓 Lab training | Manipal Jaipur Sem 4 — Big Data Analytics, EDA, Data Viz & BI, Operations Research, Cyber Laws |
+| 🤖 Interface | **Arto + Jarvis connected** — asked-Muse-only, no duplicate work |
 
 ## 🧑‍🔧 At the Workbench
 
-I make stickman explainers and voxel boss battles — then build the free tools I wish existed while making them. Every tool here was born on the workbench, tested in a real video pipeline, and shipped with instructions a beginner can follow.
+I make stickman explainers and voxel boss battles — then build the free tools I wish existed while making them. Every prototype here was born on the workbench, tested in a real video pipeline, and shipped with step-by-step instructions a beginner can follow.
 
 ```js
 const workshop = {
   engineer: "Yug",
+  clearance: "developer_architect",
   powerCore: "curiosity, recharged daily",
-  suits: ["hook-lab", "character-lock", "storyboard", "caption-pack", "retention-audit"],
+  prototypes: ["MK-I hook-lab", "MK-II character-lock", "MK-III storyboard", "MK-IV caption-pack", "MK-V retention-audit"],
   assemblyLine: "99 projects, one per day",
-  fieldTests: {
-    stickman: "@stickman.timeline.tales",
-    voxel: "Voxel Boss Fights — Altgard, 20-day season"
-  },
   motto: "One hero. Endless bosses."
 };
 ```
 
-## 🦾 Hall of Tools
-
-<div align="center">
-<img src="assets/workshop-suits.svg" width="100%" alt="Hall of Tools — five creator-tool suits in glowing bays"/>
-</div>
-
-| Bay | Tool | What it does | How to use |
-|---|---|---|---|
-| MK-I | 🎣 [reel-hook-lab](https://github.com/DRArto/reel-hook-lab) | Generate + score Reel/Shorts hooks | [Step by step →](https://github.com/DRArto/reel-hook-lab#how-to-use) |
-| MK-II | 🔒 [character-lock-prompt-kit](https://github.com/DRArto/character-lock-prompt-kit) | Keep AI characters identical every frame | [Step by step →](https://github.com/DRArto/character-lock-prompt-kit#how-to-use) |
-| MK-III | 🎬 [storyboard-shot-planner](https://github.com/DRArto/storyboard-shot-planner) | Script → timed shot list | [Step by step →](https://github.com/DRArto/storyboard-shot-planner#how-to-use) |
-| MK-IV | 💬 [caption-comment-pack](https://github.com/DRArto/caption-comment-pack) | Captions + pinned-comment votes | [Step by step →](https://github.com/DRArto/caption-comment-pack#how-to-use) |
-| MK-V | 📈 [reel-retention-audit](https://github.com/DRArto/reel-retention-audit) | Score a script before you render | [Step by step →](https://github.com/DRArto/reel-retention-audit#how-to-use) |
-
 ## 🏭 Assembly Line — 99 Projects
 
-One original project per day, Issue → branch → PR → squash. Latest off the line: **[news-aggregator](https://github.com/DRArto/news-aggregator)** (Day 10) — [how to use it →](https://github.com/DRArto/news-aggregator#how-to-use). Before it: weather app, fitness tracker, expense tracker, recipe platform, blog, portfolio, student portal, quiz, bookstore.
+Latest off the line: **[news-aggregator](https://github.com/DRArto/news-aggregator)** (Day 10). Before it: weather app, fitness tracker, expense tracker, recipe platform, blog, portfolio, student portal, quiz, bookstore.
 
 ## 🧰 Workbench Tools
 
@@ -65,6 +63,12 @@ One original project per day, Issue → branch → PR → squash. Latest off the
 **Build:** Python · Git · GitHub Actions · CodeRabbit reviews
 **Create:** AI video · storyboarding · character lock · retention editing
 **Study:** Hadoop · MapReduce · YARN · Spark · Tableau
+
+## ⚡ CONTRIBUTION MATRIX // ENERGY GRID
+
+<div align="center">
+<img src="assets/contribution-matrix.svg" width="100%" alt="Contribution matrix energy grid — one project per day"/>
+</div>
 
 ## 🤝 Open the Garage Door
 
