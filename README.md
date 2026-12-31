@@ -1,81 +1,53 @@
 <div align="center">
-<img src="assets/terminal-panel.svg" width="100%" alt="Yug Workshop Terminal — Developer Architect clearance panel, arc-reactor core, workshop hall with robotic arms and five creator-tool bays MK-I to MK-V"/>
-<img src="assets/workshop-palette.svg" width="100%" alt="Workshop palette: Reactor Cyan #7DF9FF, HUD Blue #1E90FF, Hot-Rod Red #B71313, Armor Gold #F5C518, Gunmetal #0B1117, Steel #2A343C"/>
-<img src="https://komarev.com/ghpvc/?username=DRArto&label=Workshop%20visitors&color=1E90FF&style=flat" alt="Profile views"/>
+<img src="assets/hud/01-banner.svg" width="100%" alt="ARTO FOUNDRY MK-III workshop terminal banner with reticle core and systems online"/>
+<img src="assets/hud/02-architect-hud.svg" width="100%" alt="Developer Architect HUD: Yug Pratap, 12 stars across 19 repos, Arto plus Jarvis interface"/>
 </div>
 
-## 🦾 ARMOR PROTOTYPES // ACTIVE REPOSITORIES
+<div align="center">
 
-| Prototype | System | Status |
+**Matte obsidian `#0B0F14`** · **Cyan `#38BDF8`** · **Teal `#2DD4BF`** · **Amber `#F59E0B`** · Titanium text
+
+<img src="https://komarev.com/ghpvc/?username=DRArto&label=Foundry%20visitors&color=38BDF8&style=flat" alt="Profile views"/>
+</div>
+
+<a href="https://github.com/DRArto?tab=repositories"><img src="assets/hud/03-sprint99.svg" width="100%" alt="Sprint 99 progress bar, Day 10 of 99, ten amber cells lit"/></a>
+
+## 04 // Prototypes
+
+<a href="https://github.com/DRArto/reel-hook-lab"><img src="assets/hud/04-prototypes.svg" width="100%" alt="Prototype cards: reel-hook-lab, character-lock-prompt-kit, storyboard-shot-planner, caption-comment-pack, one star each"/></a>
+
+| Prototype | System | How to use |
 |---|---|---|
-| **MK-I** 🎣 [reel-hook-lab](https://github.com/DRArto/reel-hook-lab) | Python · Generate + score Reel/Shorts hooks · ⭐ 1 | `[ONLINE]` [How to use →](https://github.com/DRArto/reel-hook-lab#how-to-use) |
-| **MK-II** 🔒 [character-lock-prompt-kit](https://github.com/DRArto/character-lock-prompt-kit) | Python · Keep AI characters identical every frame · ⭐ 1 | `[ONLINE]` [How to use →](https://github.com/DRArto/character-lock-prompt-kit#how-to-use) |
-| **MK-III** 🎬 [storyboard-shot-planner](https://github.com/DRArto/storyboard-shot-planner) | Python · Script → timed shot list · ⭐ 1 | `[ONLINE]` [How to use →](https://github.com/DRArto/storyboard-shot-planner#how-to-use) |
-| **MK-IV** 💬 [caption-comment-pack](https://github.com/DRArto/caption-comment-pack) | Python · Captions + pinned-comment votes · ⭐ 1 | `[ONLINE]` [How to use →](https://github.com/DRArto/caption-comment-pack#how-to-use) |
-| **MK-V** 📈 [reel-retention-audit](https://github.com/DRArto/reel-retention-audit) | Python · Score a script before you render · ⭐ 1 | `[ONLINE]` [How to use →](https://github.com/DRArto/reel-retention-audit#how-to-use) |
-| **ASSEMBLY** 📰 [news-aggregator](https://github.com/DRArto/news-aggregator) | Python · Day 10 of 99 projects · ⭐ 0 | `[TESTING]` [How to use →](https://github.com/DRArto/news-aggregator#how-to-use) |
+| **MK-I** [reel-hook-lab](https://github.com/DRArto/reel-hook-lab) | Generate + score Reel hooks · ⭐ 1 | [Step by step →](https://github.com/DRArto/reel-hook-lab#how-to-use) |
+| **MK-II** [character-lock-prompt-kit](https://github.com/DRArto/character-lock-prompt-kit) | Same AI character every frame · ⭐ 1 | [Step by step →](https://github.com/DRArto/character-lock-prompt-kit#how-to-use) |
+| **MK-III** [storyboard-shot-planner](https://github.com/DRArto/storyboard-shot-planner) | Script → timed shot list · ⭐ 1 | [Step by step →](https://github.com/DRArto/storyboard-shot-planner#how-to-use) |
+| **MK-IV** [caption-comment-pack](https://github.com/DRArto/caption-comment-pack) | Captions + pinned-comment votes · ⭐ 1 | [Step by step →](https://github.com/DRArto/caption-comment-pack#how-to-use) |
+| **MK-V** [reel-retention-audit](https://github.com/DRArto/reel-retention-audit) | Score a script before rendering · ⭐ 1 | [Step by step →](https://github.com/DRArto/reel-retention-audit#how-to-use) |
+| **ASSEMBLY** [news-aggregator](https://github.com/DRArto/news-aggregator) | Day 10 of 99 projects · ⭐ 0 | [Step by step →](https://github.com/DRArto/news-aggregator#how-to-use) |
 
-## 🔵 WORKSHOP TELEMETRY & SYSTEM DIAGNOSTICS
+## 05 // Creator Bay
 
-<div align="center">
-<img src="assets/telemetry.svg" width="100%" alt="Workshop telemetry blueprint strip — robotic arm, reactor core, assembly line, HUD diagnostic and retention wave"/>
-</div>
+<a href="https://www.instagram.com/stickman.timeline.tales/"><img src="assets/hud/05-creator-bay.svg" width="100%" alt="Creator bay: retention audit, stickman timeline tales, Voxel Boss Fights, Sem 4 Big Data"/></a>
 
-| System | Reading |
-|---|---|
-| 🧑‍🔧 Engineer | **Yug Pratap Singh Rajawat** — creator + tool builder, India |
-| ⭐ Power core | **12 stars** across **19 repos** · 5 creator tools at 1 star each |
-| 📅 Assembly line | **99 projects, one per day** — Day 10 shipped, Issue → branch → PR → squash |
-| 🎬 Field tests | [@stickman.timeline.tales](https://www.instagram.com/stickman.timeline.tales/) · [Voxel Boss Fights](https://www.youtube.com/@VoxelBossFights) — Altgard, 20-day season |
-| 🎓 Lab training | Manipal Jaipur Sem 4 — Big Data Analytics, EDA, Data Viz & BI, Operations Research, Cyber Laws |
-| 🤖 Interface | **Arto + Jarvis connected** — asked-Muse-only, no duplicate work |
+I make stickman explainers and voxel boss battles — then build the free tools I wish existed while making them. Every prototype is tested in a real video pipeline and shipped with step-by-step instructions a beginner can follow.
 
-## 🧑‍🔧 At the Workbench
-
-I make stickman explainers and voxel boss battles — then build the free tools I wish existed while making them. Every prototype here was born on the workbench, tested in a real video pipeline, and shipped with step-by-step instructions a beginner can follow.
-
-```js
-const workshop = {
-  engineer: "Yug",
-  clearance: "developer_architect",
-  powerCore: "curiosity, recharged daily",
-  prototypes: ["MK-I hook-lab", "MK-II character-lock", "MK-III storyboard", "MK-IV caption-pack", "MK-V retention-audit"],
-  assemblyLine: "99 projects, one per day",
-  motto: "One hero. Endless bosses."
-};
-```
-
-## 🏭 Assembly Line — 99 Projects
-
-Latest off the line: **[news-aggregator](https://github.com/DRArto/news-aggregator)** (Day 10). Before it: weather app, fitness tracker, expense tracker, recipe platform, blog, portfolio, student portal, quiz, bookstore.
-
-## 🧰 Workbench Tools
-
-<div align="center">
-<img src="https://img.shields.io/badge/Python-0B1117?style=for-the-badge&logo=python&logoColor=7DF9FF" alt="Python"/>
-<img src="https://img.shields.io/badge/Git-B71313?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-0B1117?style=for-the-badge&logo=github&logoColor=7DF9FF" alt="GitHub"/>
-<img src="https://img.shields.io/badge/Big%20Data-1E90FF?style=for-the-badge&logoColor=white" alt="Big Data"/>
-<img src="https://img.shields.io/badge/AI%20Video-F5C518?style=for-the-badge&logo=youtube&logoColor=0B1117" alt="AI Video"/>
-<img src="https://img.shields.io/badge/Storytelling-B71313?style=for-the-badge&logo=instagram&logoColor=white" alt="Storytelling"/>
-</div>
+- 🎬 [@stickman.timeline.tales](https://www.instagram.com/stickman.timeline.tales/) · [Voxel Boss Fights](https://www.youtube.com/@VoxelBossFights) — Altgard, 20-day season
+- 🎓 Manipal Jaipur Sem 4 — Big Data Analytics, EDA, Data Viz & BI, Operations Research, Cyber Laws
+- 🤖 **Arto + Jarvis connected** — asked-Muse-only, no duplicate work
+- 🏭 Assembly line: weather app, fitness tracker, expense tracker, recipe platform, blog, portfolio, student portal, quiz, bookstore → Day 10 news aggregator
 
 **Build:** Python · Git · GitHub Actions · CodeRabbit reviews
 **Create:** AI video · storyboarding · character lock · retention editing
 **Study:** Hadoop · MapReduce · YARN · Spark · Tableau
 
-## ⚡ CONTRIBUTION MATRIX // ENERGY GRID
+## 06 // Telemetry
+
+<img src="assets/hud/06-telemetry-matrix.svg" width="100%" alt="Telemetry: 19 repos, 12 stars, Day 10 of 99, 5 tools, schematic contribution matrix"/>
 
 <div align="center">
-<img src="assets/contribution-matrix.svg" width="100%" alt="Contribution matrix energy grid — one project per day"/>
-</div>
+<a href="https://www.instagram.com/stickman.timeline.tales/"><img src="https://img.shields.io/badge/INSTAGRAM-%40stickman.timeline.tales-0B0F14?style=for-the-badge&logo=instagram&logoColor=38BDF8" alt="Instagram"/></a>
+<a href="https://www.youtube.com/@VoxelBossFights"><img src="https://img.shields.io/badge/YOUTUBE-Voxel%20Boss%20Fights-0B0F14?style=for-the-badge&logo=youtube&logoColor=F59E0B" alt="YouTube"/></a>
+<a href="https://github.com/DRArto?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-DRArto-0B0F14?style=for-the-badge&logo=github&logoColor=2DD4BF" alt="GitHub"/></a>
 
-## 🤝 Open the Garage Door
-
-<div align="center">
-<a href="https://www.instagram.com/stickman.timeline.tales/"><img src="https://img.shields.io/badge/INSTAGRAM-%40stickman.timeline.tales-B71313?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B1117" alt="Instagram"/></a>
-<a href="https://www.youtube.com/@VoxelBossFights"><img src="https://img.shields.io/badge/YOUTUBE-Voxel%20Boss%20Fights-F5C518?style=for-the-badge&logo=youtube&logoColor=0B1117&labelColor=0B1117" alt="YouTube"/></a>
-<a href="https://github.com/DRArto?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-DRArto-1E90FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1117" alt="GitHub"/></a>
-
-<img src="assets/workshop-footer.svg" width="100%" alt="One hero. Endless bosses. One project per day."/>
+<img src="assets/hud/07-footer.svg" width="100%" alt="One hero, endless bosses, one project per day, ARTO FOUNDRY MK-III"/>
 </div>
