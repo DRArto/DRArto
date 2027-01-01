@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+<title id="title">Yug's tiny workshop room</title>
+<desc id="desc">A cosy animated room with a Jaipur to Chandigarh window, a monitor showing Day 11 Meme Generator, a bookshelf, a reactor lamp, and Arto the cat sleeping.</desc>
+<style>
+  .t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .b{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+  @media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+  .scroll{animation:scroll 9s linear infinite}
+  @keyframes scroll{0%{transform:translateY(0)}100%{transform:translateY(-72px)}}
+  .glow{animation:glow 2.6s ease-in-out infinite}
+  @keyframes glow{0%,100%{opacity:.45}50%{opacity:.95}}
+  .breathe{animation:breathe 3s ease-in-out infinite;transform-origin:690px 348px}
+  @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+  .zzz{animation:zzz 3s ease-in-out infinite}
+  @keyframes zzz{0%{opacity:0;transform:translateY(6px)}35%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}
+  .twinkle{animation:glow 2s ease-in-out infinite}
+</style>
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16202E"/><stop offset="1" stop-color="#0B0F14"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12324D"/><stop offset=".65" stop-color="#7A4A2B"/><stop offset="1" stop-color="#D98A4A"/></linearGradient>
+  <radialGradient id="lamp"><stop offset="0" stop-color="#BFF3FF"/><stop offset=".45" stop-color="#38BDF8" stop-opacity=".75"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  <clipPath id="screen"><rect x="356" y="128" width="238" height="128" rx="8"/></clipPath>
+</defs>
+<rect width="900" height="420" rx="24" fill="url(#wall)"/>
+<rect x="18" y="18" width="864" height="384" rx="18" fill="none" stroke="#2E3E52"/>
+<!-- floor -->
+<path d="M18 340 L882 340 L882 402 L18 402 Z" fill="#1B140F"/>
+<path d="M18 340 L882 340" stroke="#F59E0B" stroke-width="2" opacity=".55"/>
+<ellipse cx="690" cy="368" rx="118" ry="20" fill="#B71313" opacity=".72"/>
+<ellipse cx="690" cy="365" rx="92" ry="15" fill="#7F1D1D"/>
+<!-- title -->
+<text x="42" y="52" class="b" font-size="24" font-weight="700" fill="#F1F5F9">THE TINY WORKSHOP</text>
+<text x="42" y="74" class="t" font-size="12" letter-spacing="2" fill="#38BDF8">YUG · ARTO · SYSTEMS ONLINE</text>
+<!-- window -->
+<g>
+  <rect x="48" y="96" width="218" height="204" rx="14" fill="url(#sky)" stroke="#8A5A33" stroke-width="8"/>
+  <circle cx="104" cy="140" r="3" fill="#fff" class="twinkle"/><circle cx="196" cy="124" r="2.5" fill="#fff" class="twinkle"/><circle cx="228" cy="168" r="2" fill="#fff"/>
+  <circle cx="214" cy="138" r="17" fill="#FDE68A"/><circle cx="206" cy="133" r="15" fill="#12324D" opacity=".88"/>
+  <path d="M56 262 L112 210 L154 244 L198 196 L258 262 L258 292 L56 292Z" fill="#0F1B28" opacity=".9"/>
+  <path d="M157 96 V300 M48 198 H266" stroke="#8A5A33" stroke-width="7"/>
+  <rect x="62" y="308" width="190" height="30" rx="8" fill="#111720" stroke="#2E3E52"/>
+  <text x="76" y="327" class="t" font-size="12" fill="#F1F5F9">JAIPUR → CHANDIGARH</text>
+  <text x="76" y="352" class="t" font-size="11" fill="#94A3B8">schematic · foggy night ride</text>
+</g>
+<!-- poster -->
+<g>
+  <rect x="292" y="92" width="54" height="74" rx="6" fill="#F8FAFC"/>
+  <circle cx="319" cy="116" r="9" fill="none" stroke="#111827" stroke-width="3"/>
+  <path d="M319 125 V146 M319 134 L305 142 M319 134 L334 128 M319 146 L307 160 M319 146 L332 160" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
+  <text x="319" y="178" text-anchor="middle" class="t" font-size="8" fill="#94A3B8">STICKMAN</text>
+</g>
+<!-- monitor + desk -->
+<g>
+  <rect x="344" y="116" width="262" height="152" rx="14" fill="#05080C" stroke="#38BDF8" stroke-width="2"/>
+  <g clip-path="url(#screen)">
+    <rect x="356" y="128" width="238" height="128" fill="#0A1622"/>
+    <g class="scroll t" font-size="13">
+      <text x="370" y="152" fill="#2DD4BF">$ day 11 / 99</text>
+      <text x="370" y="176" fill="#F1F5F9">meme-generator ✓</text>
+      <text x="370" y="200" fill="#94A3B8">18 tests · CI green</text>
+      <text x="370" y="224" fill="#F59E0B">news-aggregator ✓</text>
+      <text x="370" y="248" fill="#38BDF8">reel-hook-lab ⭐1</text>
+      <text x="370" y="272" fill="#2DD4BF">$ day 11 / 99</text>
+      <text x="370" y="296" fill="#F1F5F9">meme-generator ✓</text>
+      <text x="370" y="320" fill="#94A3B8">18 tests · CI green</text>
+    </g>
+  </g>
+  <path d="M475 268 V292 M430 292 H520" stroke="#64748B" stroke-width="7" stroke-linecap="round"/>
+  <rect x="318" y="300" width="330" height="14" rx="5" fill="#8A5A33"/>
+  <path d="M342 314 V356 M624 314 V356" stroke="#5B3A20" stroke-width="10"/>
+  <rect x="408" y="284" width="150" height="14" rx="5" fill="#1E293B" stroke="#475569"/>
+  <rect x="574" y="282" width="34" height="20" rx="4" fill="#B71313"/>
+  <text x="591" y="297" text-anchor="middle" class="t" font-size="11" fill="#fff">☕</text>
+</g>
+<!-- reactor lamp -->
+<g>
+  <circle cx="668" cy="142" r="62" fill="url(#lamp)" class="glow"/>
+  <path d="M668 82 V112" stroke="#64748B" stroke-width="5"/>
+  <circle cx="668" cy="142" r="31" fill="#0B0F14" stroke="#38BDF8" stroke-width="4"/>
+  <circle cx="668" cy="142" r="17" fill="none" stroke="#BFF3FF" stroke-width="3"/>
+  <path d="M668 125 L682 150 H654Z" fill="#7DF9FF"/>
+  <text x="668" y="196" text-anchor="middle" class="t" font-size="10" letter-spacing="2" fill="#38BDF8">REACTOR LAMP</text>
+</g>
+<!-- bookshelf -->
+<g>
+  <rect x="724" y="92" width="132" height="218" rx="8" fill="#241710" stroke="#8A5A33" stroke-width="5"/>
+  <path d="M724 164 H856 M724 236 H856" stroke="#8A5A33" stroke-width="6"/>
+  <g class="t" font-size="11" font-weight="700">
+    <rect x="736" y="108" width="24" height="52" fill="#3776AB"/><text x="748" y="150" text-anchor="middle" fill="#fff" transform="rotate(-90 748 134)">PYTHON</text>
+    <rect x="764" y="104" width="24" height="56" fill="#F59E0B"/><text x="776" y="150" text-anchor="middle" fill="#111827" transform="rotate(-90 776 132)">JS</text>
+    <rect x="792" y="112" width="24" height="48" fill="#2DD4BF"/><text x="804" y="150" text-anchor="middle" fill="#06231F" transform="rotate(-90 804 136)">SQL</text>
+    <rect x="820" y="100" width="24" height="60" fill="#B71313"/><text x="832" y="150" text-anchor="middle" fill="#fff" transform="rotate(-90 832 130)">GIT</text>
+    <rect x="736" y="184" width="28" height="48" fill="#F5C518"/><text x="750" y="222" text-anchor="middle" fill="#111827" transform="rotate(-90 750 208)">HADOOP</text>
+    <rect x="768" y="180" width="28" height="52" fill="#38BDF8"/><text x="782" y="222" text-anchor="middle" fill="#082F49" transform="rotate(-90 782 206)">SPARK</text>
+    <rect x="800" y="188" width="42" height="20" rx="3" fill="#475569"/><text x="821" y="202" text-anchor="middle" fill="#fff">TABLEAU</text>
+    <rect x="800" y="212" width="42" height="20" rx="3" fill="#7C3AED"/><text x="821" y="226" text-anchor="middle" fill="#fff">VOXEL</text>
+  </g>
+  <circle cx="790" cy="276" r="22" fill="none" stroke="#F5C518" stroke-width="4"/>
+  <path d="M790 260 V276 L802 284" stroke="#F5C518" stroke-width="4" stroke-linecap="round"/>
+</g>
+<!-- cat Arto sleeping -->
+<g class="breathe">
+  <ellipse cx="690" cy="352" rx="62" ry="24" fill="#334155"/>
+  <circle cx="742" cy="338" r="24" fill="#475569"/>
+  <path d="M726 322 L720 302 L740 314 M750 316 L762 300 L764 324" fill="#475569"/>
+  <path d="M632 350 Q596 338 604 316" fill="none" stroke="#475569" stroke-width="12" stroke-linecap="round"/>
+  <path d="M732 340 Q738 344 744 340 M752 340 Q758 344 764 340" stroke="#E2E8F0" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="748" cy="348" r="3" fill="#F9A8D4"/>
+</g>
+<text x="772" y="316" class="b zzz" font-size="20" font-weight="700" fill="#BFF3FF">z</text>
+<text x="790" y="300" class="b zzz" font-size="26" font-weight="700" fill="#38BDF8">Z</text>
+<text x="690" y="392" text-anchor="middle" class="t" font-size="11" letter-spacing="2" fill="#FDE68A">ARTO · ON BREAK</text>
+</svg>
