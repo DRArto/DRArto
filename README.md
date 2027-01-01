@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/workshop-simple.svg" width="100%" alt="Hi, I'm Yug — I build creator tools and ship one project a day. The Workshop, systems online."/>
+<img src="assets/banner-video.gif" width="100%" alt="Cyberpunk terminal HUD animation"/>
 
 </div>
 
