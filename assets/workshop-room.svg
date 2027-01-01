@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
 <title id="title">Yug's tiny workshop room</title>
-<desc id="desc">A cosy animated room with a Jaipur to Chandigarh window, a monitor showing Day 11 Meme Generator, a bookshelf, a reactor lamp, and Arto the cat sleeping.</desc>
+<desc id="desc">A cosy animated room with a Jaipur window, a monitor showing Day 11 Meme Generator, a bookshelf, a reactor lamp, and Arto the cat sleeping.</desc>
 <style>
   .t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
   .b{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
@@ -39,8 +39,8 @@
   <path d="M56 262 L112 210 L154 244 L198 196 L258 262 L258 292 L56 292Z" fill="#0F1B28" opacity=".9"/>
   <path d="M157 96 V300 M48 198 H266" stroke="#8A5A33" stroke-width="7"/>
   <rect x="62" y="308" width="190" height="30" rx="8" fill="#111720" stroke="#2E3E52"/>
-  <text x="76" y="327" class="t" font-size="12" fill="#F1F5F9">JAIPUR → CHANDIGARH</text>
-  <text x="76" y="352" class="t" font-size="11" fill="#94A3B8">schematic · foggy night ride</text>
+  <text x="157" y="327" text-anchor="middle" class="t" font-size="12" letter-spacing="3" fill="#F1F5F9">JAIPUR</text>
+  <text x="157" y="352" text-anchor="middle" class="t" font-size="11" fill="#94A3B8">schematic · foggy night</text>
 </g>
 <!-- poster -->
 <g>

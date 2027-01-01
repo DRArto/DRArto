@@ -21,7 +21,7 @@
 
 <div align="center">
 
-<img src="assets/workshop-room.svg" width="100%" alt="Yug's tiny animated workshop room: Jaipur to Chandigarh window, monitor showing Day 11 Meme Generator, bookshelf, reactor lamp, and Arto the cat sleeping"/>
+<img src="assets/workshop-room.svg" width="100%" alt="Yug's tiny animated workshop room: Jaipur window, monitor showing Day 11 Meme Generator, bookshelf, reactor lamp, and Arto the cat sleeping"/>
 
 *Window to the road, monitor on Day 11, Arto asleep on duty.*
 
