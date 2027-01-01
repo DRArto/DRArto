@@ -21,6 +21,16 @@
 
 </div>
 
+### 📅 Shipping calendar
+
+<div align="center">
+
+<img src="assets/calendar-heatmap.svg" width="100%" alt="DRArto GitHub contribution calendar heatmap: 655 contributions across 218 active days from Dec 28, 2025 to Jan 1, 2027"/>
+
+*Real GitHub contribution graph snapshot (Jan 1, 2027) — 655 contributions across 218 active days.*
+
+</div>
+
 ### 🛠️ Creator tools
 
 Free, dependency-free Python. Every tool has step-by-step instructions.
