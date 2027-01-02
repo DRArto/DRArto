@@ -27,7 +27,7 @@ Free, dependency-free tools for creators and 99 original projects shipped in pub
 
 ## More Creator Tools & Projects
 
-Complementing the pinned repositories above, these free tools are ready to run locally:
+Complementing the pinned repositories on this profile, these free tools are ready to run locally:
 
 | Project | What it does | Guide |
 | :--- | :--- | :--- |
